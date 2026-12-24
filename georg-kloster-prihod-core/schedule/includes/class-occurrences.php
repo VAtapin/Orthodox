@@ -59,6 +59,7 @@ final class Occurrences {
     /** Resolve one original date with the same clock/DST/override rules everywhere. */
     public static function occurrence( array $rule, string $original ): ?array {
         if ( ! self::matches( $rule, $original ) ) { return null; }
+        if ( 'skip' === ( $rule['exceptions'][$original]['action'] ?? '' ) ) { return null; }
         $override = $rule['exceptions'][$original] ?? array(); $cancelled = 'cancel' === ( $override['action'] ?? '' );
         $date = $cancelled ? $original : ( $override['date'] ?? $original ); $time = $cancelled ? $rule['time'] : ( $override['time'] ?? $rule['time'] );
         $start = self::instant( $date, $time, $override['timezone'] ?? $rule['timezone'] );

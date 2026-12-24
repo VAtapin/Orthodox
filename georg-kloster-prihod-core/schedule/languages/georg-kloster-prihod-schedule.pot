@@ -82,6 +82,9 @@ msgid "Calendar service"
 msgstr ""
 
 #: includes/class-public-view.php includes/class-schedule-admin.php
+msgid "Skip this date"
+msgstr ""
+
 msgid "Cancellation"
 msgstr ""
 

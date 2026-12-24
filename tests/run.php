@@ -151,6 +151,9 @@ check( ! $location_filter->invoke( null, 0, 0 ) && ! $location_filter->invoke( n
 check( $location_filter->invoke( null, 2, 0 ) && ! $location_filter->invoke( null, 2, 617 ), 'Schedule shows the place filter only for multiple places and an unfixed block.' );
 $weekend_rule = array( 'id' => 617, 'title' => 'Божественная литургия', 'description' => '', 'kind' => 'regular', 'date' => '2026-10-17', 'until' => '', 'weekdays' => array( 6, 7 ), 'time' => '10:00', 'end' => '', 'timezone' => 'Europe/Berlin', 'location_id' => 616, 'day_icon' => true, 'vestment_color' => 'auto', 'exceptions' => array() );
 $weekend = GeorgKlosterPrihodSchedule\Occurrences::expand( $weekend_rule, new DateTimeImmutable( '2026-10-12 Europe/Berlin' ), new DateTimeImmutable( '2026-10-26 Europe/Berlin' ) );
+$skip_rule = $weekend_rule; $skip_rule['exceptions'] = array( '2026-10-17' => array( 'action' => 'skip' ), '2026-10-18' => array( 'action' => 'cancel' ) );
+$skip_events = GeorgKlosterPrihodSchedule\Occurrences::expand( $skip_rule, new DateTimeImmutable( '2026-10-12 Europe/Berlin' ), new DateTimeImmutable( '2026-10-26 Europe/Berlin' ) );
+check( 3 === count( $skip_events ) && '2026-10-18' === $skip_events[0]['original_date'] && $skip_events[0]['cancelled'] && ! $skip_events[1]['cancelled'], 'Skipped dates disappear while cancellations and other occurrences remain.' );
 check( array( '2026-10-17 10:00', '2026-10-18 10:00', '2026-10-24 10:00', '2026-10-25 10:00' ) === array_map( static fn( $event ) => $event['start']->format( 'Y-m-d H:i' ), $weekend ), 'Standalone Schedule expands only Saturday and Sunday liturgies at 10:00.' );
 check( array( 'auto' ) === array_values( array_unique( array_column( $weekend, 'vestment_color' ) ) ), 'Calendar vestment color mode survives recurrence expansion.' );
 $vestment_colors = array( 'gold' => 'gold', 'white' => 'white', 'blue' => 'blue', 'red' => 'red', 'green' => 'green', 'violet' => 'purple', 'black' => 'black' );

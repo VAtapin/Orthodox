@@ -106,7 +106,7 @@ final class Schedule_Admin {
     private static function row( $index, string $date, array $change, array $rule ): string {
         $prefix = 'gkpsch_exceptions[' . $index . ']';
         $html = '<fieldset class="gkpsch-exception-row"><legend>' . esc_html__( 'Exception', 'georg-kloster-prihod-schedule' ) . '</legend><div class="gkpsch-service-grid"><label class="gkpsch-service-field">' . esc_html__( 'Original date', 'georg-kloster-prihod-schedule' ) . self::input( $prefix . '[original]', $date, 'date' ) . '</label><label class="gkpsch-service-field">' . esc_html__( 'Action', 'georg-kloster-prihod-schedule' ) . '<select name="' . esc_attr( $prefix . '[action]' ) . '">';
-        foreach ( array( 'cancel' => __( 'Cancellation', 'georg-kloster-prihod-schedule' ), 'replace' => __( 'Reschedule / change time', 'georg-kloster-prihod-schedule' ), 'color' => __( 'Vestment color for this date', 'georg-kloster-prihod-schedule' ) ) as $key => $label ) {
+        foreach ( array( 'cancel' => __( 'Cancellation', 'georg-kloster-prihod-schedule' ), 'skip' => __( 'Skip this date', 'georg-kloster-prihod-schedule' ), 'replace' => __( 'Reschedule / change time', 'georg-kloster-prihod-schedule' ), 'color' => __( 'Vestment color for this date', 'georg-kloster-prihod-schedule' ) ) as $key => $label ) {
             $html .= '<option value="' . esc_attr( $key ) . '"' . selected( $change['action'] ?? 'cancel', $key, false ) . '>' . esc_html( $label ) . '</option>';
         }
         $html .= '</select></label></div><div class="gkpsch-service-grid" data-gkpsch-replacement>';

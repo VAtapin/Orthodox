@@ -68,6 +68,7 @@ final class Schedule {
         foreach ( $rule['exceptions'] as $original => $change ) {
             if ( ! is_string( $original ) || ! Occurrences::matches( $rule, $original ) || ! is_array( $change ) ) { throw new \InvalidArgumentException( __( 'An exception must refer to an existing service date.', 'georg-kloster-prihod-schedule' ) ); }
             if ( 'cancel' === ( $change['action'] ?? '' ) ) { $exceptions[ $original ] = array( 'action' => 'cancel' ); continue; }
+            if ( 'skip' === ( $change['action'] ?? '' ) ) { $exceptions[ $original ] = array( 'action' => 'skip' ); continue; }
             if ( 'color' === ( $change['action'] ?? '' ) ) { $exceptions[$original] = array( 'action' => 'color', 'vestment_color' => Calendar_Colors::validate( $change['vestment_color'] ?? '' ) ); continue; }
             if ( 'replace' !== ( $change['action'] ?? '' ) ) { throw new \InvalidArgumentException( __( 'Select cancellation or rescheduling.', 'georg-kloster-prihod-schedule' ) ); }
             $replacement = array( 'action' => 'replace', 'date' => $change['date'] ?? $original, 'time' => $change['time'] ?? $rule['time'], 'end' => $change['end'] ?? $rule['end'], 'timezone' => $change['timezone'] ?? $rule['timezone'] );

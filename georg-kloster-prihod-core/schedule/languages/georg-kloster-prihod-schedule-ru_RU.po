@@ -490,6 +490,9 @@ msgid "Basic details"
 msgstr "Основные сведения"
 
 #: includes/class-public-view.php includes/class-schedule-admin.php
+msgid "Skip this date"
+msgstr "Пропустить эту дату"
+
 msgid "Cancellation"
 msgstr "Отмена"
 

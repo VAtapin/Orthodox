@@ -2,6 +2,8 @@
 
 ## Current state
 
+Parish Core 0.2.13 adds a tested option to skip individual service dates without displaying a cancellation. WordPress.org publication is not yet confirmed.
+
 The repository contains the Georg-Kloster Prihod theme (1.1.1), Parish Core (0.2.12), and Connect Hub (0.4.10 submitted to WordPress.org; local source may include unreleased changes). The theme has five visual styles, native Customizer controls, standard WordPress widget and primary/footer menu locations, English gettext source strings, and Russian, German, Polish, and Ukrainian catalogs. Footer links are managed by assigning a standard menu to the Footer menu location. Author: Atapin Vladimir (`atapin`); site: https://georg-kloster.ru/; email: atapin@gmail.com.
 
 The footer no longer generates a fixed list of site links. It renders the standard WordPress menu assigned to the Footer menu location; per-language menus can be assigned through the normal WordPress/WPML menu workflow. The theme package has not been installed on production.
