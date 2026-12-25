@@ -10,7 +10,7 @@ import sys
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'scripts'))
 from compile_po import read_catalog
-from plugin_messages import PLUGINS, source_messages, plugin_folder
+from plugin_messages import PLUGINS, source_messages, plugin_folder, script_catalogs, plugin_locales
 
 parser = argparse.ArgumentParser()
 parser.add_argument('--only', choices=list(PLUGINS))
@@ -25,7 +25,7 @@ for domain, handle in PLUGINS.items():
         if path.suffix in ('.php', '.js', '.css'):
             assert not re.search('[А-Яа-яЁё]', path.read_text(encoding='utf-8')), (domain, path, 'Non-English executable source')
     folder = plugin_folder(domain) / 'languages'
-    for locale in (['ru_RU', 'de_DE'] if domain == 'georg-kloster-connect-hub' else ['ru_RU']):
+    for locale in plugin_locales(domain):
         path = folder / f'{domain}-{locale}.po'
         source = read_catalog(path)
         with path.with_suffix('.mo').open('rb') as stream:
@@ -40,12 +40,14 @@ for domain, handle in PLUGINS.items():
             assert locale != 'ru_RU' or re.search('[А-Яа-яЁё]', value) or key in ('Telegram', 'WhatsApp', 'Facebook', 'Instagram', 'VK', 'OK'), (domain, key, 'Non-Russian UI')
             count += 1
         javascript = source_messages(domain, javascript_only=True)
-        for suffix in (handle, hashlib.md5(b'assets/blocks.js').hexdigest()):
-            jed = json.loads((folder / f'{domain}-{locale}-{suffix}.json').read_text(encoding='utf-8'))
-            messages = jed['locale_data']['messages']
-            assert jed['domain'] == domain and messages['']['lang'] == locale
-            assert set(messages) == set(javascript) | {''}, (domain, 'Editor coverage mismatch')
-            for key in javascript:
-                assert messages[key] == [source[key]], (domain, key, 'PHP/JS translations differ')
+        for script_handle, script_path in script_catalogs(domain, handle).items():
+            keys = {key for key, paths in javascript.items() if script_path in paths}
+            for suffix in (script_handle, hashlib.md5(script_path.encode()).hexdigest()):
+                jed = json.loads((folder / f'{domain}-{locale}-{suffix}.json').read_text(encoding='utf-8'))
+                messages = jed['locale_data']['messages']
+                assert jed['domain'] == domain and messages['']['lang'] == locale
+                assert set(messages) == keys | {''}, (domain, 'Editor coverage mismatch')
+                for key in keys:
+                    assert messages[key] == [source[key]], (domain, key, 'PHP/JS translations differ')
 
 print(f'Plugin catalogs passed: {count} translated messages across bundled PHP and editor catalogs.')

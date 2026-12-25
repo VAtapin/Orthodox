@@ -33,7 +33,8 @@ final class Demo_Importer {
     private static function key( array $pack, string $key ): string { return $pack['id'] . ':' . $pack['locale'] . ':' . $key; }
 
     private static function find( array $pack, string $key, string $type ): int {
-        $found = get_posts( array( 'post_type' => 'gkpc_location' === $type ? Directory::location_types() : $type, 'post_status' => array_values( get_post_stati() ), 'numberposts' => 1, 'fields' => 'ids', 'meta_key' => '_gkpc_demo_key', 'meta_value' => self::key( $pack, $key ), 'suppress_filters' => true ) );
+        // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key, WordPress.DB.SlowDBQuery.slow_db_query_meta_value -- Admin-only import looks up existing items by persistent import key.
+        $found = get_posts( array( 'post_type' => 'gkpc_location' === $type ? Directory::location_types() : $type, 'post_status' => array_values( get_post_stati() ), 'numberposts' => 1, 'fields' => 'ids', 'meta_key' => '_gkpc_demo_key', 'meta_value' => self::key( $pack, $key ), 'suppress_filters' => false, 'lang' => '' ) );
         return $found ? (int) $found[0] : 0;
     }
 
@@ -49,7 +50,7 @@ final class Demo_Importer {
         if ( ! $temporary || ! copy( $source, $temporary ) ) { throw new \RuntimeException( 'Could not prepare demo image.' ); }
         $id = media_handle_sideload( array( 'name' => basename( $source ), 'tmp_name' => $temporary ), 0, $row['caption'], array( 'post_title' => $row['title'], 'post_excerpt' => sanitize_textarea_field( $row['caption'] ), 'meta_input' => array( '_gkpc_demo_key' => self::key( $pack, 'image-' . $key ) ) ) );
         if ( is_file( $temporary ) ) { wp_delete_file( $temporary ); }
-        if ( is_wp_error( $id ) ) { throw new \RuntimeException( $id->get_error_message() ); }
+        if ( is_wp_error( $id ) ) { throw new \RuntimeException( esc_html( $id->get_error_message() ) ); }
         update_post_meta( $id, '_wp_attachment_image_alt', sanitize_text_field( $row['alt'] ) );
         return (int) $id;
     }
@@ -58,7 +59,7 @@ final class Demo_Importer {
         $existing = self::find( $pack, $key, $type );
         if ( $existing ) { return $existing; }
         $id = wp_insert_post( wp_slash( array( 'post_type' => $type, 'post_status' => 'publish', 'post_title' => $row['title'], 'post_name' => 'gkpc-demo-' . $key, 'post_content' => '', 'meta_input' => array( '_gkpc_demo_key' => self::key( $pack, $key ) ) ) ), true );
-        if ( is_wp_error( $id ) ) { throw new \RuntimeException( $id->get_error_message() ); }
+        if ( is_wp_error( $id ) ) { throw new \RuntimeException( esc_html( $id->get_error_message() ) ); }
         return (int) $id;
     }
 
@@ -99,7 +100,7 @@ final class Demo_Importer {
         // An owner edit during an interrupted import always wins.
         if ( '' === get_post_field( 'post_content', $id ) ) {
             $result = wp_update_post( wp_slash( array( 'ID' => $id, 'post_content' => self::content( $row['blocks'], $state, $pack ), 'post_excerpt' => sanitize_textarea_field( $row['excerpt'] ?? '' ) ) ), true );
-            if ( is_wp_error( $result ) ) { throw new \RuntimeException( $result->get_error_message() ); }
+            if ( is_wp_error( $result ) ) { throw new \RuntimeException( esc_html( $result->get_error_message() ) ); }
             if ( isset( $row['image'], $state['media'][ $row['image'] ] ) ) { set_post_thumbnail( $id, $state['media'][ $row['image'] ] ); }
             if ( isset( $row['category'], $state['categories'][ $row['category'] ] ) ) { wp_set_post_terms( $id, array( $state['categories'][ $row['category'] ] ), 'category' ); }
         }
@@ -108,11 +109,12 @@ final class Demo_Importer {
 
     private static function menu( array $pack, array $state ): int {
         $key = self::key( $pack, 'menu' );
+        // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key, WordPress.DB.SlowDBQuery.slow_db_query_meta_value -- Admin-only import looks up existing items by persistent import key.
         $found = get_terms( array( 'taxonomy' => 'nav_menu', 'hide_empty' => false, 'meta_key' => '_gkpc_demo_key', 'meta_value' => $key ) );
         $menu = $found && ! is_wp_error( $found ) ? (int) $found[0]->term_id : 0;
         if ( ! $menu ) {
             $menu = wp_create_nav_menu( $pack['menu_title'] );
-            if ( is_wp_error( $menu ) ) { throw new \RuntimeException( $menu->get_error_message() ); }
+            if ( is_wp_error( $menu ) ) { throw new \RuntimeException( esc_html( $menu->get_error_message() ) ); }
             update_term_meta( $menu, '_gkpc_demo_key', $key );
         }
         $items = wp_get_nav_menu_items( $menu ) ?: array();
@@ -121,17 +123,18 @@ final class Demo_Importer {
             $id = $state['pages'][ $page_key ];
             if ( in_array( $id, $linked, true ) || 'publish' !== get_post_status( $id ) ) { continue; }
             $result = wp_update_nav_menu_item( $menu, 0, array( 'menu-item-object-id' => $id, 'menu-item-object' => 'page', 'menu-item-type' => 'post_type', 'menu-item-status' => 'publish' ) );
-            if ( is_wp_error( $result ) ) { throw new \RuntimeException( $result->get_error_message() ); }
+            if ( is_wp_error( $result ) ) { throw new \RuntimeException( esc_html( $result->get_error_message() ) ); }
         }
         return (int) $menu;
     }
 
     private static function category( array $pack, string $key, string $name ): int {
         $tag = self::key( $pack, 'category-' . $key );
+        // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key, WordPress.DB.SlowDBQuery.slow_db_query_meta_value -- Admin-only import looks up existing items by persistent import key.
         $found = get_terms( array( 'taxonomy' => 'category', 'hide_empty' => false, 'meta_key' => '_gkpc_demo_key', 'meta_value' => $tag ) );
         if ( $found && ! is_wp_error( $found ) ) { return (int) $found[0]->term_id; }
         $term = wp_insert_term( $name, 'category', array( 'slug' => wp_unique_term_slug( 'gkpc-demo-' . $key, (object) array( 'taxonomy' => 'category', 'parent' => 0 ) ) ) );
-        if ( is_wp_error( $term ) ) { throw new \RuntimeException( $term->get_error_message() ); }
+        if ( is_wp_error( $term ) ) { throw new \RuntimeException( esc_html( $term->get_error_message() ) ); }
         update_term_meta( $term['term_id'], '_gkpc_demo_key', $tag );
         return (int) $term['term_id'];
     }

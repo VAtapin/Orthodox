@@ -22,6 +22,7 @@ final class Profile {
         $profile = self::raw();
         foreach ( array( 'name', 'short_name', 'description', 'address' ) as $key ) {
             if ( '' !== $profile[ $key ] ) {
+                // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML requires this public hook name.
                 $translated = apply_filters( 'wpml_translate_single_string', false, 'georg-kloster-prihod-core', 'profile-' . $key );
                 if ( is_string( $translated ) && '' !== $translated ) { $profile[ $key ] = $translated; }
             }
@@ -32,6 +33,7 @@ final class Profile {
     public static function register_strings( array $profile ): void {
         foreach ( array( 'name', 'short_name', 'description', 'address' ) as $key ) {
             if ( ! empty( $profile[ $key ] ) && is_string( $profile[ $key ] ) ) {
+                // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML requires this public hook name.
                 do_action( 'wpml_register_single_string', 'georg-kloster-prihod-core', 'profile-' . $key, $profile[ $key ] );
             }
         }

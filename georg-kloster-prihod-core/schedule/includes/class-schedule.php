@@ -7,13 +7,14 @@ final class Schedule {
         if ( ! Modules::enabled( 'schedule' ) ) { return; }
         add_action( 'init', array( self::class, 'register' ) );
         add_action( 'add_meta_boxes', function () {
-            add_meta_box( 'gkpsch-service', __( 'Service scheduling', 'georg-kloster-prihod-schedule' ), array( Schedule_Admin::class, 'render' ), 'gkpsch_service' );
+            add_meta_box( 'gkpsch-service', __( 'Service scheduling', 'georg-kloster-prihod-core' ), array( Schedule_Admin::class, 'render' ), 'gkpsch_service' );
         } );
         add_action( 'save_post_gkpsch_service', array( Schedule_Admin::class, 'save' ) );
         add_filter( 'wp_insert_post_data', array( Schedule_Admin::class, 'before_save' ), 10, 2 );
         add_action( 'admin_notices', array( Schedule_Admin::class, 'notice' ) );
         add_action( 'save_post_gkpsch_service', static function ( int $id ) {
             if ( 'publish' === get_post_status( $id ) ) {
+                // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML requires this public hook name.
                 do_action( 'wpml_register_single_string', 'georg-kloster-prihod-schedule', 'service-' . $id, get_the_title( $id ) );
             }
         }, 20 );
@@ -24,7 +25,7 @@ final class Schedule {
     public static function register(): void {
         $caps = array_map( fn() => 'manage_gkpsch_schedule', Capabilities::directory() );
         register_post_type( 'gkpsch_service', array(
-            'labels' => array( 'name' => __( 'Schedule', 'georg-kloster-prihod-schedule' ), 'singular_name' => __( 'Service', 'georg-kloster-prihod-schedule' ), 'add_new_item' => __( 'Add a service', 'georg-kloster-prihod-schedule' ) ),
+            'labels' => array( 'name' => __( 'Schedule', 'georg-kloster-prihod-core' ), 'singular_name' => __( 'Service', 'georg-kloster-prihod-core' ), 'add_new_item' => __( 'Add a service', 'georg-kloster-prihod-core' ) ),
             'public' => false, 'show_ui' => true, 'show_in_menu' => 'gkpc', 'show_in_rest' => false,
             'rewrite' => false, 'query_var' => false, 'supports' => array( 'title', 'editor', 'revisions' ),
             'capabilities' => $caps, 'map_meta_cap' => false, 'delete_with_user' => false,
@@ -41,45 +42,45 @@ final class Schedule {
     public static function validate( array $input ): array {
         $rule = array_merge( self::defaults(), array_intersect_key( $input, self::defaults() ) );
         $rule['vestment_color'] = Calendar_Colors::validate( $rule['vestment_color'] );
-        if ( ! in_array( $rule['day_icon'], array( true, false, 1, 0, '1', '0', '' ), true ) ) { throw new \InvalidArgumentException( __( 'Invalid schedule fields.', 'georg-kloster-prihod-schedule' ) ); }
+        if ( ! in_array( $rule['day_icon'], array( true, false, 1, 0, '1', '0', '' ), true ) ) { throw new \InvalidArgumentException( esc_html__( 'Invalid schedule fields.', 'georg-kloster-prihod-core' ) ); }
         $rule['day_icon'] = in_array( $rule['day_icon'], array( true, 1, '1' ), true );
         foreach ( array( 'kind', 'date', 'until', 'time', 'end', 'timezone' ) as $key ) {
-            if ( ! is_string( $rule[ $key ] ) ) { throw new \InvalidArgumentException( __( 'Invalid schedule fields.', 'georg-kloster-prihod-schedule' ) ); }
+            if ( ! is_string( $rule[ $key ] ) ) { throw new \InvalidArgumentException( esc_html__( 'Invalid schedule fields.', 'georg-kloster-prihod-core' ) ); }
         }
         if ( ! in_array( $rule['kind'], array( 'regular', 'single', 'holiday' ), true ) || ! Occurrences::date( $rule['date'] )
             || ! Occurrences::time( $rule['time'] ) || ( $rule['end'] && ! Occurrences::time( $rule['end'] ) )
             || ( $rule['until'] && ( ! Occurrences::date( $rule['until'] ) || $rule['until'] < $rule['date'] ) ) ) {
-            throw new \InvalidArgumentException( __( 'Check the service type, dates and times.', 'georg-kloster-prihod-schedule' ) );
+            throw new \InvalidArgumentException( esc_html__( 'Check the service type, dates and times.', 'georg-kloster-prihod-core' ) );
         }
         $rule['location_id'] = self::location( $rule['location_id'] );
         if ( $rule['timezone'] && ! in_array( $rule['timezone'], timezone_identifiers_list(), true ) ) {
-            throw new \InvalidArgumentException( __( 'Enter a named time zone.', 'georg-kloster-prihod-schedule' ) );
+            throw new \InvalidArgumentException( esc_html__( 'Enter a named time zone.', 'georg-kloster-prihod-core' ) );
         }
-        if ( ! is_array( $rule['weekdays'] ) || ! is_array( $rule['exceptions'] ) ) { throw new \InvalidArgumentException( __( 'Check the recurrence and exceptions.', 'georg-kloster-prihod-schedule' ) ); }
+        if ( ! is_array( $rule['weekdays'] ) || ! is_array( $rule['exceptions'] ) ) { throw new \InvalidArgumentException( esc_html__( 'Check the recurrence and exceptions.', 'georg-kloster-prihod-core' ) ); }
         $days = array();
         foreach ( $rule['weekdays'] as $day ) {
-            if ( ! is_scalar( $day ) || ! preg_match( '/^[1-7]$/D', (string) $day ) ) { throw new \InvalidArgumentException( __( 'Invalid weekday.', 'georg-kloster-prihod-schedule' ) ); }
+            if ( ! is_scalar( $day ) || ! preg_match( '/^[1-7]$/D', (string) $day ) ) { throw new \InvalidArgumentException( esc_html__( 'Invalid weekday.', 'georg-kloster-prihod-core' ) ); }
             $days[] = (int) $day;
         }
         $rule['weekdays'] = array_values( array_unique( $days ) );
-        if ( 'regular' === $rule['kind'] && ! $days ) { throw new \InvalidArgumentException( __( 'Select the recurrence days.', 'georg-kloster-prihod-schedule' ) ); }
+        if ( 'regular' === $rule['kind'] && ! $days ) { throw new \InvalidArgumentException( esc_html__( 'Select the recurrence days.', 'georg-kloster-prihod-core' ) ); }
         $exceptions = array();
-        if ( count( $rule['exceptions'] ) > 366 ) { throw new \InvalidArgumentException( __( 'Too many exceptions.', 'georg-kloster-prihod-schedule' ) ); }
+        if ( count( $rule['exceptions'] ) > 366 ) { throw new \InvalidArgumentException( esc_html__( 'Too many exceptions.', 'georg-kloster-prihod-core' ) ); }
         foreach ( $rule['exceptions'] as $original => $change ) {
-            if ( ! is_string( $original ) || ! Occurrences::matches( $rule, $original ) || ! is_array( $change ) ) { throw new \InvalidArgumentException( __( 'An exception must refer to an existing service date.', 'georg-kloster-prihod-schedule' ) ); }
+            if ( ! is_string( $original ) || ! Occurrences::matches( $rule, $original ) || ! is_array( $change ) ) { throw new \InvalidArgumentException( esc_html__( 'An exception must refer to an existing service date.', 'georg-kloster-prihod-core' ) ); }
             if ( 'cancel' === ( $change['action'] ?? '' ) ) { $exceptions[ $original ] = array( 'action' => 'cancel' ); continue; }
             if ( 'skip' === ( $change['action'] ?? '' ) ) { $exceptions[ $original ] = array( 'action' => 'skip' ); continue; }
             if ( 'color' === ( $change['action'] ?? '' ) ) { $exceptions[$original] = array( 'action' => 'color', 'vestment_color' => Calendar_Colors::validate( $change['vestment_color'] ?? '' ) ); continue; }
-            if ( 'replace' !== ( $change['action'] ?? '' ) ) { throw new \InvalidArgumentException( __( 'Select cancellation or rescheduling.', 'georg-kloster-prihod-schedule' ) ); }
+            if ( 'replace' !== ( $change['action'] ?? '' ) ) { throw new \InvalidArgumentException( esc_html__( 'Select cancellation or rescheduling.', 'georg-kloster-prihod-core' ) ); }
             $replacement = array( 'action' => 'replace', 'date' => $change['date'] ?? $original, 'time' => $change['time'] ?? $rule['time'], 'end' => $change['end'] ?? $rule['end'], 'timezone' => $change['timezone'] ?? $rule['timezone'] );
-            foreach ( array( 'date', 'time', 'end', 'timezone' ) as $key ) { if ( ! is_string( $replacement[ $key ] ) ) { throw new \InvalidArgumentException( __( 'Invalid exception.', 'georg-kloster-prihod-schedule' ) ); } }
+            foreach ( array( 'date', 'time', 'end', 'timezone' ) as $key ) { if ( ! is_string( $replacement[ $key ] ) ) { throw new \InvalidArgumentException( esc_html__( 'Invalid exception.', 'georg-kloster-prihod-core' ) ); } }
             $replacement['location_id'] = self::location( $change['location_id'] ?? $rule['location_id'] );
             if ( array_key_exists( 'vestment_color', $change ) ) { $replacement['vestment_color'] = Calendar_Colors::validate( $change['vestment_color'] ); }
-            if ( $replacement['timezone'] && ! in_array( $replacement['timezone'], timezone_identifiers_list(), true ) ) { throw new \InvalidArgumentException( __( 'Invalid rescheduling time zone.', 'georg-kloster-prihod-schedule' ) ); }
+            if ( $replacement['timezone'] && ! in_array( $replacement['timezone'], timezone_identifiers_list(), true ) ) { throw new \InvalidArgumentException( esc_html__( 'Invalid rescheduling time zone.', 'georg-kloster-prihod-core' ) ); }
             $replacement['timezone'] = self::timezone( $replacement['location_id'], $replacement['timezone'] );
             if ( ! Occurrences::date( $replacement['date'] ) || ! Occurrences::time( $replacement['time'] ) || ( $replacement['end'] && ! Occurrences::time( $replacement['end'] ) )
                 || ! Occurrences::instant( $replacement['date'], $replacement['time'], $replacement['timezone'] ) ) {
-                throw new \InvalidArgumentException( __( 'Invalid date or nonexistent local rescheduling time.', 'georg-kloster-prihod-schedule' ) );
+                throw new \InvalidArgumentException( esc_html__( 'Invalid date or nonexistent local rescheduling time.', 'georg-kloster-prihod-core' ) );
             }
             $exceptions[ $original ] = $replacement;
             self::check_interval( $replacement['date'], $replacement['time'], $replacement['end'], $replacement['timezone'] );
@@ -87,7 +88,7 @@ final class Schedule {
         $rule['exceptions'] = $exceptions;
         $zone = self::timezone( $rule['location_id'], $rule['timezone'] );
         if ( 'regular' !== $rule['kind'] && ! Occurrences::instant( $rule['date'], $rule['time'], $zone ) ) {
-            throw new \InvalidArgumentException( __( 'This local time does not exist because of a clock change.', 'georg-kloster-prihod-schedule' ) );
+            throw new \InvalidArgumentException( esc_html__( 'This local time does not exist because of a clock change.', 'georg-kloster-prihod-core' ) );
         }
         if ( 'regular' !== $rule['kind'] ) { self::check_interval( $rule['date'], $rule['time'], $rule['end'], $zone ); }
         return $rule;
@@ -95,14 +96,14 @@ final class Schedule {
     private static function check_interval( string $date, string $time, string $end, string $zone ): void {
         if ( ! $end ) { return; }
         $end_date = $end <= $time ? ( new \DateTimeImmutable( $date ) )->modify( '+1 day' )->format( 'Y-m-d' ) : $date;
-        if ( ! Occurrences::instant( $end_date, $end, $zone ) ) { throw new \InvalidArgumentException( __( 'The end time does not exist because of a clock change.', 'georg-kloster-prihod-schedule' ) ); }
+        if ( ! Occurrences::instant( $end_date, $end, $zone ) ) { throw new \InvalidArgumentException( esc_html__( 'The end time does not exist because of a clock change.', 'georg-kloster-prihod-core' ) ); }
     }
     private static function location( $id ): int {
         if ( '' === $id || 0 === $id || '0' === $id ) {
-            throw new \InvalidArgumentException( __( 'Select a service place before saving.', 'georg-kloster-prihod-schedule' ) );
+            throw new \InvalidArgumentException( esc_html__( 'Select a service place before saving.', 'georg-kloster-prihod-core' ) );
         }
         if ( ! is_scalar( $id ) || ! ctype_digit( (string) $id ) || (int) $id < 1 || ! in_array( get_post_type( (int) $id ), \GeorgKlosterPrihodCore\Directory::location_types(), true ) || in_array( get_post_status( (int) $id ), array( 'trash', 'auto-draft' ), true ) ) {
-            throw new \InvalidArgumentException( __( 'Select an existing service place.', 'georg-kloster-prihod-schedule' ) );
+            throw new \InvalidArgumentException( esc_html__( 'Select an existing service place.', 'georg-kloster-prihod-core' ) );
         }
         return (int) $id;
     }
@@ -122,6 +123,7 @@ final class Schedule {
         foreach ( get_posts( array( 'post_type' => 'gkpsch_service', 'post_status' => 'publish', 'numberposts' => -1 ) ) as $post ) {
             $data = get_post_meta( $post->ID, '_gkpsch_service', true );
             if ( ! is_array( $data ) || empty( $data['date'] ) ) { continue; }
+            // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML requires this public hook name.
             $translated = apply_filters( 'wpml_translate_single_string', false, 'georg-kloster-prihod-schedule', 'service-' . $post->ID );
             $title = is_string( $translated ) && '' !== $translated ? $translated : $post->post_title;
             $rule = array_merge( self::defaults(), $data, array( 'id' => $post->ID, 'title' => $title, 'description' => $post->post_content ) );

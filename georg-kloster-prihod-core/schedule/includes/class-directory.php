@@ -8,6 +8,7 @@ final class Directory {
     public static function details( int $id ): array { return \GeorgKlosterPrihodCore\Directory::details( $id ); }
     public static function title( int $id ): string {
         $title = get_the_title( $id );
+        // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML requires this public hook name.
         $translated = apply_filters( 'wpml_translate_single_string', false, 'georg-kloster-prihod-schedule', 'location-' . $id );
         return is_string( $translated ) && '' !== $translated ? $translated : $title;
     }

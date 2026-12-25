@@ -3,7 +3,7 @@ Contributors: vatapin
 Tags: parish, church, clergy, contacts
 Requires at least: 6.5
 Requires PHP: 8.0
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 0.2.13
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html

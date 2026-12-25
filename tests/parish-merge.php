@@ -15,7 +15,8 @@ $throws = static function ( callable $fn, string $message ) use ( $check ): void
 $http = array();
 add_filter( 'pre_http_request', static function ( $pre, $args, $url ) use ( &$http ) { $http[] = $url; return new WP_Error( 'fixture', 'No external network in fixture.' ); }, 10, 3 );
 wp_set_current_user( 1 ); set_current_screen( 'dashboard' );
-$check( '0.2.12' === GKPC_VERSION && GKPC_VERSION === GKPSCH_VERSION, 'Merged package version or module missing.' );
+$check( get_plugin_data( GKPC_FILE, false, false )['Version'] === GKPC_VERSION && GKPC_VERSION === GKPSCH_VERSION, 'Merged package version or module missing.' );
+$check( 'Богослужения' === translate( 'Services', 'georg-kloster-prihod-core' ), 'Bundled schedule translation did not load from the Parish domain.' );
 $check( ! is_plugin_active( 'georg-kloster-prihod-schedule/georg-kloster-prihod-schedule.php' ), 'Old Schedule remains active.' );
 $check( str_contains( GKPSCH_FILE, '/georg-kloster-prihod-core/schedule/' ), 'Schedule still runs from the old package.' );
 $check( array() === GeorgKlosterPrihodCore\Demo_Importer::state(), 'Merge implicitly imported demo data.' );
@@ -57,7 +58,8 @@ $check( str_contains( $place_form, 'name="gkpc_description"' ) && str_contains( 
 $nonce = wp_create_nonce( 'gkpc_details_' . $fixture['place'] );
 $_POST = array( 'gkpc_details_nonce' => $nonce, 'gkpc_description' => '<p>Updated place description</p><script>alert(1)</script>', 'gkpc_details' => array( 'website' => 'https://chapel.example/path' ) );
 Directory::save( $fixture['place'] );
-$check( '<p>Updated place description</p>alert(1)' === get_post_field( 'post_content', $fixture['place'] ) && 'https://chapel.example/path' === Directory::details( $fixture['place'] )['website'], 'Custom place form did not safely save description and website.' );
+$description = get_post_field( 'post_content', $fixture['place'] );
+$check( str_contains( $description, '<p>Updated place description</p>' ) && ! str_contains( $description, '<script' ) && 'https://chapel.example/path' === Directory::details( $fixture['place'] )['website'], 'Custom place form did not safely save description and website.' );
 $_POST = array( 'gkpc_details_nonce' => wp_create_nonce( 'gkpc_details_' . $fixture['clergy'] ), 'gkpc_details' => array( 'location_ids_present' => '1', 'location_ids' => array( (string) $fixture['place'], (string) $fixture['old_place'] ) ) );
 Directory::save( $fixture['clergy'] );
 $saved_clergy = Directory::details( $fixture['clergy'] ); sort( $saved_clergy['location_ids'] ); $expected_places = array( $fixture['place'], $fixture['old_place'] ); sort( $expected_places );

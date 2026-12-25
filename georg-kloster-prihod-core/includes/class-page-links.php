@@ -45,7 +45,7 @@ final class Page_Links {
 
     public static function render(): void {
         $saved = self::get();
-        $posts = get_posts( array( 'post_type' => array( 'page', 'post' ), 'post_status' => 'publish', 'numberposts' => -1, 'orderby' => 'title', 'order' => 'ASC', 'suppress_filters' => true ) );
+        $posts = get_posts( array( 'post_type' => array( 'page', 'post' ), 'post_status' => 'publish', 'numberposts' => -1, 'orderby' => 'title', 'order' => 'ASC', 'suppress_filters' => false, 'lang' => '' ) );
         echo '<h2>' . esc_html__( 'Site sections', 'georg-kloster-prihod-core' ) . '</h2>';
         echo '<p>' . esc_html__( 'Choose the content shown in the theme navigation and home page. Each language uses its linked WordPress translation.', 'georg-kloster-prihod-core' ) . '</p>';
         echo '<form method="post" action="' . esc_url( admin_url( 'options.php' ) ) . '">';

@@ -7,7 +7,6 @@ final class Plugin {
     public const REST_NAMESPACE = 'gkpsch/v1';
 
     public static function boot(): void {
-        load_plugin_textdomain( 'georg-kloster-prihod-schedule', false, dirname( plugin_basename( GKPSCH_FILE ) ) . '/languages' );
         Capabilities::maybe_upgrade();
         add_action( 'init', array( Directory::class, 'register' ) );
         Schedule::hooks();

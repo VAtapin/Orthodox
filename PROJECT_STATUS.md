@@ -2,9 +2,9 @@
 
 ## Current state
 
-Parish Core 0.2.13 adds a tested option to skip individual service dates without displaying a cancellation. WordPress.org publication is not yet confirmed.
+Parish Core 0.2.13 adds a "Skip this date" schedule exception: skipped occurrences are omitted, while cancellations remain visible. The owner confirmed the same-version test worked. The WordPress.org review ZIP uses a single `georg-kloster-prihod-core` gettext domain for Parish and Schedule. The bundled Russian, German, and Polish catalogs each cover 285 strings, including block editor strings. English is the source language. Static Plugin Check reported zero errors and warnings on WordPress 7.2. The ZIP passed 81 WordPress integration assertions, including loading the bundled Russian schedule catalog. The review ZIP is built with `python scripts/package.py --only parish-core`. WordPress.org publication is pending. Review baseline: `f2338ff`.
 
-The repository contains the Georg-Kloster Prihod theme (1.1.1), Parish Core (0.2.12), and Connect Hub (0.4.10 submitted to WordPress.org; local source may include unreleased changes). The theme has five visual styles, native Customizer controls, standard WordPress widget and primary/footer menu locations, English gettext source strings, and Russian, German, Polish, and Ukrainian catalogs. Footer links are managed by assigning a standard menu to the Footer menu location. Author: Atapin Vladimir (`atapin`); site: https://georg-kloster.ru/; email: atapin@gmail.com.
+The repository contains the Georg-Kloster Prihod theme (1.1.1), Parish Core (0.2.13), and Connect Hub (0.4.10 submitted to WordPress.org; local source may include unreleased changes). The theme has five visual styles, native Customizer controls, standard WordPress widget and primary/footer menu locations, English gettext source strings, and Russian, German, Polish, and Ukrainian catalogs. Footer links are managed by assigning a standard menu to the Footer menu location. Author: Atapin Vladimir (`atapin`); site: https://georg-kloster.ru/; email: atapin@gmail.com.
 
 The footer no longer generates a fixed list of site links. It renders the standard WordPress menu assigned to the Footer menu location; per-language menus can be assigned through the normal WordPress/WPML menu workflow. The theme package has not been installed on production.
 

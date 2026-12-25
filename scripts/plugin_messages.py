@@ -1,4 +1,4 @@
-"""Extract and compile bundled Russian catalogs for the three standalone plugins."""
+"""Extract and compile bundled catalogs for the standalone plugins."""
 from pathlib import Path
 import hashlib
 import json
@@ -10,12 +10,22 @@ ROOT = Path(__file__).resolve().parent.parent
 PLUGINS = {
     'georg-kloster-prihod-core': 'gkpc-blocks',
     'georg-kloster-connect-hub': 'gkps-blocks',
-    'georg-kloster-prihod-schedule': 'gkpsch-blocks',
 }
 
 
 def plugin_folder(domain: str) -> Path:
-    return ROOT / 'georg-kloster-prihod-core' / 'schedule' if domain == 'georg-kloster-prihod-schedule' else ROOT / domain
+    return ROOT / domain
+
+
+def script_catalogs(domain: str, handle: str) -> dict[str, str]:
+    scripts = {handle: 'assets/blocks.js'}
+    if domain == 'georg-kloster-prihod-core':
+        scripts['gkpsch-blocks'] = 'schedule/assets/blocks.js'
+    return scripts
+
+
+def plugin_locales(domain: str) -> tuple[str, ...]:
+    return ('ru_RU', 'de_DE', 'pl_PL') if domain == 'georg-kloster-prihod-core' else ('ru_RU', 'de_DE')
 
 
 def source_messages(domain: str, javascript_only: bool = False) -> dict[str, list[str]]:
@@ -44,19 +54,21 @@ def compile_plugins( only: str | None = None ) -> None:
         folder.mkdir(exist_ok=True)
         expected = source_messages(domain)
         js = source_messages(domain, javascript_only=True)
-        locales = ['ru_RU', 'de_DE'] if domain == 'georg-kloster-connect-hub' else ['ru_RU']
-        for locale in locales:
+        for locale in plugin_locales(domain):
             path = folder / f'{domain}-{locale}.po'
             messages = read_catalog(path)
             assert set(messages) == set(expected) | {''}, (domain, locale, 'Missing or unused translations', set(expected) - set(messages), set(messages) - set(expected) - {''})
             path.with_suffix('.mo').write_bytes(compile_mo(messages))
             plural = 'nplurals=2; plural=(n != 1);' if locale == 'de_DE' else 'nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);'
-            jed = {'domain': domain, 'locale_data': {'messages': {
-                '': {'domain': domain, 'lang': locale, 'plural-forms': plural},
-                **{key: [messages[key]] for key in sorted(js)},
-            }}}
-            for suffix in (handle, hashlib.md5(b'assets/blocks.js').hexdigest()):
-                (folder / f'{domain}-{locale}-{suffix}.json').write_text(json.dumps(jed, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+            if locale == 'pl_PL':
+                plural = 'nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);'
+            for script_handle, script_path in script_catalogs(domain, handle).items():
+                jed = {'domain': domain, 'locale_data': {'messages': {
+                    '': {'domain': domain, 'lang': locale, 'plural-forms': plural},
+                    **{key: [messages[key]] for key, paths in sorted(js.items()) if script_path in paths},
+                }}}
+                for suffix in (script_handle, hashlib.md5(script_path.encode()).hexdigest()):
+                    (folder / f'{domain}-{locale}-{suffix}.json').write_text(json.dumps(jed, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         header = 'Content-Type: text/plain; charset=UTF-8\nX-Domain: ' + domain + '\n'
         pot = ['msgid ""\nmsgstr ' + json.dumps(header)]
         for key, paths in sorted(expected.items()):

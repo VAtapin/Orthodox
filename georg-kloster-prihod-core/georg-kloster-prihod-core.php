@@ -36,6 +36,7 @@ add_action( 'admin_notices', array( 'GeorgKlosterPrihodCore\\Place_Media', 'noti
 add_action( 'pre_get_posts', array( 'GeorgKlosterPrihodCore\\Directory', 'unified_list' ) );
 add_filter( 'wp_count_posts', array( 'GeorgKlosterPrihodCore\\Directory', 'counts' ), 10, 3 );
 add_action( 'init', static function () {
+    // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- Register bundled catalogs for installs without a WordPress.org language pack.
     load_plugin_textdomain( 'georg-kloster-prihod-core', false, dirname( plugin_basename( GKPC_FILE ) ) . '/languages' );
 }, 0 );
 add_action( 'init', array( 'GeorgKlosterPrihodCore\\Directory', 'register' ) );

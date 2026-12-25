@@ -88,8 +88,8 @@ final class Directory {
 
     public static function save( int $id ): void {
         if ( wp_is_post_revision( $id ) || wp_is_post_autosave( $id ) || ! current_user_can( 'edit_post', $id ) ) { return; }
-        $nonce = $_POST['gkpc_details_nonce'] ?? '';
-        if ( ! is_string( $nonce ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $nonce ) ), 'gkpc_details_' . $id ) ) { return; }
+        $nonce = is_string( $_POST['gkpc_details_nonce'] ?? null ) ? sanitize_text_field( wp_unslash( $_POST['gkpc_details_nonce'] ) ) : '';
+        if ( ! wp_verify_nonce( $nonce, 'gkpc_details_' . $id ) ) { return; }
         $post = get_post( $id );
         if ( ! $post ) { return; }
         if ( isset( $_POST['gkpc_description'] ) && is_string( $_POST['gkpc_description'] ) ) {
@@ -101,6 +101,7 @@ final class Directory {
                 add_action( $save_hook, array( self::class, 'save' ) );
             }
         }
+        // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized, WordPress.Security.ValidatedSanitizedInput.MissingUnslash -- Structured input is unslashed and validated field by field before storage.
         $input = $_POST['gkpc_details'] ?? array();
         if ( ! is_array( $input ) ) { return; }
         $details = self::details( $id );
@@ -130,6 +131,7 @@ final class Directory {
             $details['location_ids'] = array_values( array_unique( $valid_ids ) );
         }
         update_post_meta( $id, '_gkpc_details', wp_slash( $details ) );
+        // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML requires this public hook name.
         if ( in_array( $post->post_type, self::location_types(), true ) ) { do_action( 'wpml_register_single_string', 'georg-kloster-prihod-schedule', 'location-' . $id, get_the_title( $id ) ); }
     }
 }

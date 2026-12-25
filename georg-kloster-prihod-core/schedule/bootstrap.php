@@ -11,6 +11,6 @@ foreach ( array(
     'class-admin', 'class-lock', 'class-occurrences', 'class-schedule', 'class-schedule-admin',
     'class-calendar-provider', 'class-calendar-adapter', 'class-calendar-colors', 'class-calendar-icons',
     'class-schedule-calendar', 'class-calendar-reminders', 'class-public-view',
-) as $part ) { require_once __DIR__ . '/includes/' . $part . '.php'; }
+) as $gkpsch_part ) { require_once __DIR__ . '/includes/' . $gkpsch_part . '.php'; }
 
 add_action( 'init', array( 'GeorgKlosterPrihodSchedule\\Plugin', 'boot' ), 0 );

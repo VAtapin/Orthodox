@@ -1,326 +1,485 @@
 msgid ""
 msgstr "Project-Id-Version: georg-kloster-prihod-core\nLanguage: ru_RU\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
 
-#: includes/class-demo-importer.php
+msgid "A confirmed day icon from the calendar API takes priority. If the API does not link an icon to the date, the Sunday or weekday fallback is used. The built-in weekday icon depicts the Savior; select another image from the media library for your church."
+msgstr "Подтверждённая икона дня из календарного API имеет приоритет. Если API не связывает образ с датой, используется запасной воскресный или будничный образ. Встроенный будничный образ — Спаситель; для конкретного храма можно выбрать другую икону из медиатеки."
+
 msgid "A demo import is already running. Please try again later."
 msgstr "Импорт демо уже выполняется. Повторите попытку позже."
-
-#: includes/class-page-links.php
-msgid "About"
-msgstr "О нас"
-
-#: includes/class-admin.php includes/class-place-media.php
-msgid "Access denied."
-msgstr "Доступ запрещён."
-
-#: includes/class-schedule-module.php
-msgid "Activate Parish network-wide to replace a network-active Parish Schedule."
-msgstr "Активируйте «Приход» для всей сети, чтобы заменить сетевой плагин богослужений."
-
-#: includes/class-demo-admin.php
-msgid "Add three example services to Parish. Dates are illustrative and do not represent a real parish schedule."
-msgstr "Добавить три примерных богослужения в «Приход». Даты демонстрационные и не являются расписанием настоящего прихода."
-
-#: includes/class-directory.php includes/class-profile.php
-msgid "Address"
-msgstr "Адрес"
-
-#: includes/class-demo-admin.php
-msgid "Apply selected demo options"
-msgstr "Применить выбранные параметры демо"
-
-#: includes/class-page-links.php
-msgid "Calendar"
-msgstr "Календарь"
-
-#: includes/class-admin.php
-msgid "Chapel"
-msgstr "Часовня"
-
-#: includes/class-place-media.php
-msgid "Choose a logo and up to 24 photos from the media library."
-msgstr "Выберите логотип и не более 24 фотографий из медиатеки."
-
-#: includes/class-place-media.php
-msgid "Choose a place logo"
-msgstr "Выбрать логотип места служения"
-
-#: includes/class-place-media.php
-msgid "Choose images"
-msgstr "Выбрать изображения"
-
-#: includes/class-place-media.php
-msgid "Choose place photos"
-msgstr "Выбрать фотографии места служения"
-
-#: includes/class-page-links.php
-msgid "Choose the content shown in the theme navigation and home page. Each language uses its linked WordPress translation."
-msgstr "Выберите страницы для навигации и главной страницы темы. Для каждого языка используется связанный перевод страницы WordPress."
-
-#: includes/class-admin.php
-msgid "Church"
-msgstr "Храм"
-
-#: assets/blocks.js includes/class-blocks.php includes/class-directory.php
-msgid "Clergy"
-msgstr "Духовенство"
-
-#: includes/class-directory.php
-msgid "Clergy member"
-msgstr "Священнослужитель"
-
-#: includes/class-page-links.php
-msgid "Clergy page"
-msgstr "Страница духовенства"
-
-#: includes/class-demo-admin.php
-msgid "Confirm the demo import first."
-msgstr "Сначала подтвердите импорт демо."
-
-#: includes/class-page-links.php
-msgid "Contact requests"
-msgstr "Обращения"
-
-#: includes/class-page-links.php
-msgid "Contacts"
-msgstr "Контакты"
-
-#: includes/class-demo-admin.php
-msgid "Demo content"
-msgstr "Демо-данные"
-
-#: includes/class-demo-admin.php
-msgid "Demo content has been imported. Repeating the action will not duplicate items or overwrite your edits."
-msgstr "Демо-данные импортированы. Повторный запуск не создаст копии материалов и не перезапишет ваши правки."
-
-#: includes/class-demo-admin.php
-msgid "Demo content language"
-msgstr "Язык демо-данных"
-
-#: includes/class-profile.php
-msgid "Description"
-msgstr "Описание"
-
-#: includes/class-directory.php
-msgid "Details"
-msgstr "Дополнительные сведения"
-
-#: includes/class-page-links.php
-msgid "Donations"
-msgstr "Пожертвования"
-
-#: includes/class-demo-admin.php
-msgid "Edit demo page"
-msgstr "Редактировать демо-страницу"
-
-#: includes/class-directory.php includes/class-profile.php
-msgid "Email"
-msgstr "Электронная почта"
-
-#: includes/class-demo-admin.php
-msgid "English"
-msgstr "Английский"
-
-#: includes/class-page-links.php
-msgid "First visit"
-msgstr "Первое посещение"
-
-#: georg-kloster-prihod-core.php
-msgid "Georg-Kloster Parish"
-msgstr "Georg-Kloster — Приход"
-
-#: includes/class-demo-admin.php
-msgid "I understand that this creates fictional demonstration content on this site."
-msgstr "Я понимаю, что на этом сайте будут созданы вымышленные демонстрационные материалы."
-
-#: includes/class-demo-admin.php
-msgid "Import an editable fictional parish and diocese. Photographs of Saint George Monastery are illustrations, not photographs of the fictional parish."
-msgstr "Импорт редактируемого примера вымышленного прихода и епархии. Снимки Свято-Георгиевского монастыря используются как иллюстрации и не изображают вымышленный приход."
-
-#: includes/class-demo-admin.php
-msgid "Import demo content"
-msgstr "Импортировать демо-данные"
-
-#: includes/class-profile.php
-msgid "Invalid profile."
-msgstr "Некорректные данные прихода."
-
-#: includes/class-demo-admin.php
-msgid "Items to create: %1$d pages, %2$d posts, %3$d images. Existing content is kept."
-msgstr "Будет создано: страниц — %1$d, записей — %2$d, изображений — %3$d. Существующие материалы сохраняются."
-
-#: includes/class-place-media.php
-msgid "Logo"
-msgstr "Логотип"
-
-#: includes/class-admin.php
-msgid "Monastery"
-msgstr "Монастырь"
-
-#: includes/class-profile.php
-msgid "Name"
-msgstr "Название"
-
-#: includes/class-page-links.php
-msgid "News"
-msgstr "Новости"
-
-#: includes/class-profile.php
-msgid "Organisation type"
-msgstr "Тип общины"
-
-#: includes/class-demo-admin.php
-msgid "Pages included in the demo"
-msgstr "Страницы в составе демо"
-
-#: includes/class-admin.php
-msgid "Parish"
-msgstr "Приход"
-
-#: assets/blocks.js includes/class-blocks.php
-msgid "Parish contacts"
-msgstr "Контакты прихода"
-
-#: assets/blocks.js includes/class-admin.php includes/class-blocks.php
-msgid "Parish profile"
-msgstr "Сведения о приходе"
-
-#: georg-kloster-prihod-core.php
-msgid "Parish profile, clergy, service places and service schedules for WordPress."
-msgstr "Профиль прихода, духовенство, места служения и расписание богослужений для WordPress."
-
-#: includes/class-directory.php includes/class-profile.php
-msgid "Phone"
-msgstr "Телефон"
-
-#: includes/class-page-links.php
-msgid "Photo gallery"
-msgstr "Фотогалерея"
-
-#: includes/class-place-media.php
-msgid "Photos"
-msgstr "Фотографии"
-
-#: includes/class-directory.php
-msgid "Place logo and photos"
-msgstr "Логотип и фотографии места служения"
-
-#: assets/blocks.js
-msgid "Places"
-msgstr "Места служения"
-
-#: includes/class-place-media.php
-msgid "Remove images"
-msgstr "Убрать изображения"
-
-#: includes/class-demo-admin.php
-msgid "Russian"
-msgstr "Русский"
-
-#: includes/class-page-links.php
-msgid "Save sections"
-msgstr "Сохранить разделы"
-
-#: includes/class-page-links.php
-msgid "Select content"
-msgstr "Выбрать страницу"
-
-#: includes/class-place-media.php
-msgid "Select image attachments only."
-msgstr "Выбирайте только изображения из медиатеки."
-
-#: includes/class-page-links.php
-msgid "Sermons"
-msgstr "Проповеди"
-
-#: includes/class-directory.php
-msgid "Service place"
-msgstr "Место служения"
-
-#: includes/class-blocks.php includes/class-directory.php
-msgid "Service places"
-msgstr "Места служения"
-
-#: includes/class-page-links.php
-msgid "Service schedule"
-msgstr "Расписание богослужений"
-
-#: includes/class-profile.php
-msgid "Short name"
-msgstr "Краткое название"
-
-#: includes/class-demo-admin.php
-msgid "Show demo preview"
-msgstr "Показать состав демо"
-
-#: includes/class-page-links.php
-msgid "Site sections"
-msgstr "Разделы сайта"
-
-#: includes/class-demo-admin.php
-msgid "The import creates published demo pages, posts, images and a separate menu. It does not send messages, enable payment services, install plugins or contact an external service."
-msgstr "Импорт создаёт опубликованные демо-страницы, записи, изображения и отдельное меню. Он не отправляет сообщения, не включает платёжные сервисы, не устанавливает плагины и не обращается к внешним сервисам."
-
-#: includes/class-demo-admin.php
-msgid "The import did not finish. Saved demo items remain; repeat the import to resume without duplicating them."
-msgstr "Импорт не завершился. Созданные демо-материалы сохранены; повторите импорт, чтобы продолжить без дубликатов."
-
-#: includes/class-place-media.php
-msgid "These images are displayed separately from the description, in the Places block and the schedule for this place."
-msgstr "Эти изображения выводятся отдельно от описания: в блоке «Места служения» и расписании этого места."
-
-#: includes/class-demo-admin.php
-msgid "This changes the front-page selection, not the content of your current homepage. Filled fields and assigned menus remain unchanged. You can restore the previous front page under Settings > Reading."
-msgstr "Будет изменён выбор главной страницы. Содержимое вашей текущей главной, заполненные поля и назначенные меню сохранятся. Прежнюю главную можно вернуть в разделе «Настройки → Чтение»."
-
-#: includes/class-directory.php
-msgid "Time zone (leave empty to use WordPress time zone)"
-msgstr "Часовой пояс (оставьте пустым, чтобы использовать часовой пояс WordPress)"
-
-#: includes/class-place-media.php
-msgid "Use selected images"
-msgstr "Использовать выбранные изображения"
-
-#: includes/class-demo-admin.php
-msgid "Use the demo homepage. Fill empty parish/theme fields and page links; assign the demo menu only if the primary menu is unassigned."
-msgstr "Использовать демо как главную. Заполнить пустые поля прихода/темы и ссылки на страницы; назначить демо-меню, только если основное меню не назначено."
-
-#: includes/class-demo-admin.php
-msgid "View created homepage"
-msgstr "Посмотреть созданную главную"
-
-#: includes/class-profile.php
-msgid "Website"
-msgstr "Сайт"
-
-#: includes/class-demo-admin.php
-msgid "Without Schedule, the demo includes an ordinary editable schedule page. No plugin is required for the page content."
-msgstr "Без плагина расписания демо содержит обычную редактируемую страницу с расписанием. Для её содержимого плагины не нужны."
-
-#: includes/class-demo-admin.php includes/class-demo-importer.php
-msgid "You do not have permission to import this demo."
-msgstr "У вас нет прав для импорта этих демо-данных."
 
 msgid "A list of upcoming services."
 msgstr "Список ближайших богослужений."
 
+msgid "About"
+msgstr "О нас"
+
+msgid "Access denied."
+msgstr "Доступ запрещён."
+
+msgid "Action"
+msgstr "Действие"
+
+msgid "Activate Parish network-wide to replace a network-active Parish Schedule."
+msgstr "Активируйте «Приход» для всей сети, чтобы заменить сетевой плагин богослужений."
+
+msgid "Add a service"
+msgstr "Добавить богослужение"
+
+msgid "Add a service place first"
+msgstr "Сначала добавьте место служения"
+
+msgid "Add an exception"
+msgstr "Добавить исключение"
+
+msgid "Add three example services to Parish. Dates are illustrative and do not represent a real parish schedule."
+msgstr "Добавить три примерных богослужения в «Приход». Даты демонстрационные и не являются расписанием настоящего прихода."
+
+msgid "Address"
+msgstr "Адрес"
+
+msgid "All places"
+msgstr "Все места"
+
+msgid "An end time earlier than or equal to the start time means the following day. Recurring services at nonexistent local times are skipped during the spring clock change; the first occurrence is used during the autumn clock change."
+msgstr "Окончание раньше или равное началу означает следующий день. При весеннем переводе часов несуществующее время регулярной службы пропускается; осенью используется первое вхождение времени."
+
+msgid "An exception must refer to an existing service date."
+msgstr "Исключение должно относиться к существующей дате службы."
+
+msgid "Apply selected demo options"
+msgstr "Применить выбранные параметры демо"
+
+msgid "April"
+msgstr "Апрель"
+
+msgid "Ask a question"
+msgstr "Задать вопрос"
+
+msgid "August"
+msgstr "Август"
+
+msgid "Automatic calendar color"
+msgstr "Автоматически по календарю"
+
+msgid "Basic details"
+msgstr "Основные сведения"
+
+msgid "Before your visit"
+msgstr "Перед посещением"
+
+msgid "Black"
+msgstr "Чёрный"
+
+msgid "Blue"
+msgstr "Голубой"
+
+msgid "Built-in image"
+msgstr "Встроенный образ"
+
+msgid "Calendar"
+msgstr "Календарь"
+
+msgid "Calendar profile"
+msgstr "Календарный профиль"
+
+msgid "Calendar service"
+msgstr "Календарный сервис"
+
+msgid "Cancellation"
+msgstr "Отмена"
+
+msgid "Cancelled"
+msgstr "Отменено"
+
+msgid "Cancelled dates: %1$d. Rescheduled: %2$d."
+msgstr "Отменённых дат: %1$d. Переносов: %2$d."
+
+msgid "Cannot save the service"
+msgstr "Не удалось сохранить богослужение"
+
+msgid "Changes"
+msgstr "Изменения"
+
+msgid "Chapel"
+msgstr "Часовня"
+
+msgid "Check the recurrence and exceptions."
+msgstr "Проверьте повторение и исключения."
+
+msgid "Check the service date, time and place. Changes and cancellations are marked in the schedule."
+msgstr "Проверьте дату, время и место богослужения. Изменения и отмены отмечены в расписании."
+
+msgid "Check the service type, dates and times."
+msgstr "Проверьте тип, даты и время службы."
+
+msgid "Checking the calendar…"
+msgstr "Проверяем календарь…"
+
+msgid "Choose a logo and up to 24 photos from the media library."
+msgstr "Выберите логотип и не более 24 фотографий из медиатеки."
+
+msgid "Choose a place logo"
+msgstr "Выбрать логотип места служения"
+
+msgid "Choose an icon"
+msgstr "Выбрать икону"
+
+msgid "Choose images"
+msgstr "Выбрать изображения"
+
+msgid "Choose place photos"
+msgstr "Выбрать фотографии места служения"
+
+msgid "Choose the content shown in the theme navigation and home page. Each language uses its linked WordPress translation."
+msgstr "Выберите страницы для навигации и главной страницы темы. Для каждого языка используется связанный перевод страницы WordPress."
+
+msgid "Church"
+msgstr "Храм"
+
+msgid "Clergy"
+msgstr "Духовенство"
+
+msgid "Clergy member"
+msgstr "Священнослужитель"
+
+msgid "Clergy page"
+msgstr "Страница духовенства"
+
+msgid "Clergy rank"
+msgstr "Сан / должность"
+
+msgid "Color samples"
+msgstr "Образцы цветов"
+
+msgid "Commemorations of the day"
+msgstr "Памятования дня"
+
+msgid "Confirm the demo import first."
+msgstr "Сначала подтвердите импорт демо."
+
+msgid "Contact requests"
+msgstr "Обращения"
+
+msgid "Contacts"
+msgstr "Контакты"
+
+msgid "Could not connect to the calendar service."
+msgstr "Не удалось подключиться к календарному сервису."
+
+msgid "Count"
+msgstr "Количество"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Date / recurrence start"
+msgstr "Дата / начало повторений"
+
+msgid "Date-specific exceptions"
+msgstr "Исключения отдельных дат"
+
+msgid "Dates with a separate color: %d."
+msgstr "Дат с отдельным цветом: %d."
+
+msgid "December"
+msgstr "Декабрь"
+
+msgid "Demo content"
+msgstr "Демо-данные"
+
+msgid "Demo content has been imported. Repeating the action will not duplicate items or overwrite your edits."
+msgstr "Демо-данные импортированы. Повторный запуск не создаст копии материалов и не перезапишет ваши правки."
+
+msgid "Demo content language"
+msgstr "Язык демо-данных"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Details"
+msgstr "Дополнительные сведения"
+
+msgid "Directions"
+msgstr "Как добраться"
+
+msgid "Donations"
+msgstr "Пожертвования"
+
+msgid "Edit demo page"
+msgstr "Редактировать демо-страницу"
+
+msgid "Email"
+msgstr "Электронная почта"
+
+msgid "Enable the weekly reminder"
+msgstr "Включить недельное напоминание"
+
+msgid "End time (optional)"
+msgstr "Окончание (необязательно)"
+
+msgid "English"
+msgstr "Английский"
+
+msgid "Enter a date, time and place. For a recurring service, select the weekdays."
+msgstr "Укажите дату, время и место. Для регулярной службы выберите дни недели."
+
+msgid "Enter a named time zone."
+msgstr "Укажите именованный часовой пояс."
+
 msgid "Example"
 msgstr "Пример"
+
+msgid "Exception"
+msgstr "Исключение"
+
+msgid "Fallback schedule icons"
+msgstr "Запасные иконы расписания"
+
+msgid "Fasting:"
+msgstr "Пост:"
+
+msgid "Feast and day icon"
+msgstr "Праздник и икона дня"
+
+msgid "Feast day"
+msgstr "Праздничная"
+
+msgid "Feasts for the next seven days. Open the editor, select a time and place, and confirm the service."
+msgstr "Праздники на ближайшие семь дней. Откройте редактор, выберите время и место и подтвердите богослужение."
+
+msgid "February"
+msgstr "Февраль"
+
+msgid "First visit"
+msgstr "Первое посещение"
+
+msgid "Fri"
+msgstr "Пт"
+
+msgid "Friday"
+msgstr "Пятница"
+
+msgid "From %1$s to %2$s"
+msgstr "С %1$s по %2$s"
+
+msgid "From %s, without an end date"
+msgstr "С %s, без конечной даты"
+
+msgid "Georg-Kloster Parish"
+msgstr "Georg-Kloster — Приход"
+
+msgid "Gold / yellow"
+msgstr "Золотой / жёлтый"
+
+msgid "Green"
+msgstr "Зелёный"
+
+msgid "I understand that this creates fictional demonstration content on this site."
+msgstr "Я понимаю, что на этом сайте будут созданы вымышленные демонстрационные материалы."
+
+msgid "Import an editable fictional parish and diocese. Photographs of Saint George Monastery are illustrations, not photographs of the fictional parish."
+msgstr "Импорт редактируемого примера вымышленного прихода и епархии. Снимки Свято-Георгиевского монастыря используются как иллюстрации и не изображают вымышленный приход."
+
+msgid "Import demo content"
+msgstr "Импортировать демо-данные"
 
 msgid "Insert a Shortcode block on a page and paste an example. Replace 123 with the ID shown in the service place edit URL (post=123). Omit location to include all places. The editor also provides equivalent Parish and Schedule blocks."
 msgstr "Добавьте на страницу блок «Шорткод» и вставьте пример. Замените 123 идентификатором места из адреса его редактирования (post=123). Для всех мест уберите параметр location. В редакторе также доступны соответствующие блоки прихода и расписания."
 
+msgid "Invalid calendar profile."
+msgstr "Некорректный профиль календаря."
+
+msgid "Invalid date or nonexistent local rescheduling time."
+msgstr "Некорректная дата или несуществующее местное время переноса."
+
+msgid "Invalid date."
+msgstr "Некорректная дата."
+
+msgid "Invalid exception."
+msgstr "Некорректное исключение."
+
+msgid "Invalid exceptions."
+msgstr "Некорректные исключения."
+
+msgid "Invalid original date."
+msgstr "Некорректная исходная дата."
+
+msgid "Invalid profile."
+msgstr "Некорректные данные прихода."
+
+msgid "Invalid rescheduling time zone."
+msgstr "Некорректный часовой пояс переноса."
+
+msgid "Invalid schedule fields."
+msgstr "Некорректные поля расписания."
+
+msgid "Invalid weekday."
+msgstr "Некорректный день недели."
+
+msgid "Items to create: %1$d pages, %2$d posts, %3$d images. Existing content is kept."
+msgstr "Будет создано: страниц — %1$d, записей — %2$d, изображений — %3$d. Существующие материалы сохраняются."
+
+msgid "January"
+msgstr "Январь"
+
+msgid "July"
+msgstr "Июль"
+
+msgid "June"
+msgstr "Июнь"
+
+msgid "Last recurrence date (optional)"
+msgstr "Последняя дата повторений (необязательно)"
+
+msgid "List"
+msgstr "Список"
+
+msgid "Liturgy"
+msgstr "Литургия"
+
+msgid "Logo"
+msgstr "Логотип"
+
+msgid "Manage places"
+msgstr "Управление местами служения"
+
+msgid "Manage services"
+msgstr "Управление богослужениями"
+
+msgid "March"
+msgstr "Март"
+
+msgid "May"
+msgstr "Май"
+
+msgid "Mon"
+msgstr "Пн"
+
+msgid "Monastery"
+msgstr "Монастырь"
+
+msgid "Monday"
+msgstr "Понедельник"
+
+msgid "Month"
+msgstr "Месяц"
+
+msgid "Name"
+msgstr "Название"
+
+msgid "New date"
+msgstr "Новая дата"
+
+msgid "New end time"
+msgstr "Новое окончание"
+
+msgid "New start time"
+msgstr "Новое начало"
+
+msgid "News"
+msgstr "Новости"
+
+msgid "Next period"
+msgstr "Следующий период"
+
+msgid "Next service"
+msgstr "Ближайшее богослужение"
+
+msgid "No highlighting"
+msgstr "Без выделения"
+
 msgid "No parameters."
 msgstr "Без параметров."
+
+msgid "No services are listed for the selected period."
+msgstr "Богослужения на выбранный период не указаны."
+
+msgid "No services are listed for this date."
+msgstr "Богослужения на эту дату не указаны."
+
+msgid "No upcoming service is listed yet."
+msgstr "Ближайшая служба пока не указана."
+
+msgid "Not configured"
+msgstr "Не настроено"
+
+msgid "November"
+msgstr "Ноябрь"
+
+msgid "October"
+msgstr "Октябрь"
+
+msgid "One-time"
+msgstr "Разовая"
+
+msgid "Organisation type"
+msgstr "Тип общины"
+
+msgid "Original date"
+msgstr "Исходная дата"
+
+msgid "Pages included in the demo"
+msgstr "Страницы в составе демо"
 
 msgid "Parameters"
 msgstr "Параметры"
 
+msgid "Parish"
+msgstr "Приход"
+
 msgid "Parish address, phone, email and website."
 msgstr "Адрес, телефон, электронная почта и сайт прихода."
 
+msgid "Parish contacts"
+msgstr "Контакты прихода"
+
 msgid "Parish name and description."
 msgstr "Название и описание прихода."
+
+msgid "Parish profile"
+msgstr "Сведения о приходе"
+
+msgid "Parish profile, clergy, service places and service schedules for WordPress."
+msgstr "Профиль прихода, духовенство, места служения и расписание богослужений для WordPress."
+
+msgid "Parish: this week's feasts"
+msgstr "Приход: праздники недели"
+
+msgid "Period"
+msgstr "Период"
+
+msgid "Phone"
+msgstr "Телефон"
+
+msgid "Photo gallery"
+msgstr "Фотогалерея"
+
+msgid "Photos"
+msgstr "Фотографии"
+
+msgid "Place"
+msgstr "Место"
+
+msgid "Place ID (0 for all)"
+msgstr "Идентификатор места (0 — все)"
+
+msgid "Place after rescheduling"
+msgstr "Место после переноса"
+
+msgid "Place logo and photos"
+msgstr "Логотип и фотографии места служения"
+
+msgid "Places"
+msgstr "Места служения"
+
+msgid "Previous period"
+msgstr "Предыдущий период"
+
+msgid "Print"
+msgstr "Печать"
+
+msgid "Publication date"
+msgstr "Дата публикации"
 
 msgid "Published clergy profiles."
 msgstr "Опубликованные сведения о духовенстве."
@@ -328,8 +487,161 @@ msgstr "Опубликованные сведения о духовенстве.
 msgid "Published service places with logos and photos."
 msgstr "Опубликованные места служения с логотипами и фотографиями."
 
+msgid "Recommendation: %1$s — %2$s. You can change the color."
+msgstr "Рекомендация: %1$s — %2$s. Цвет можно изменить."
+
+msgid "Recurrence"
+msgstr "Повторение"
+
+msgid "Recurring"
+msgstr "Регулярная"
+
+msgid "Red"
+msgstr "Красный"
+
+msgid "Remove exception"
+msgstr "Удалить исключение"
+
+msgid "Remove images"
+msgstr "Убрать изображения"
+
+msgid "Reschedule / change time"
+msgstr "Перенос / изменение времени"
+
+msgid "Rescheduled from %s"
+msgstr "Перенесено с %s"
+
+msgid "Resurrection of Christ — Descent into Hades"
+msgstr "Воскресение Христово — Сошествие во ад"
+
+msgid "Russian"
+msgstr "Русский"
+
+msgid "Sat"
+msgstr "Сб"
+
+msgid "Saturday"
+msgstr "Суббота"
+
+msgid "Save calendar service"
+msgstr "Сохранить календарный сервис"
+
+msgid "Save sections"
+msgstr "Сохранить разделы"
+
+msgid "Schedule"
+msgstr "Расписание"
+
+msgid "Schedule changes"
+msgstr "Изменения в расписании"
+
+msgid "Schedule period"
+msgstr "Период расписания"
+
+msgid "Schedule settings"
+msgstr "Настройки расписания"
+
+msgid "Schedule view"
+msgstr "Вид расписания"
+
+msgid "Select a place"
+msgstr "Выберите место"
+
+msgid "Select a service place before saving."
+msgstr "Выберите место служения перед сохранением."
+
+msgid "Select a vestment color from the list."
+msgstr "Выберите цвет облачения из списка."
+
+msgid "Select an existing service place."
+msgstr "Выберите существующее место служения."
+
+msgid "Select an image from the media library."
+msgstr "Выберите изображение из медиатеки."
+
+msgid "Select cancellation or rescheduling."
+msgstr "Выберите отмену или перенос."
+
+msgid "Select content"
+msgstr "Выбрать страницу"
+
+msgid "Select image attachments only."
+msgstr "Выбирайте только изображения из медиатеки."
+
+msgid "Select the day and time for the weekly reminder."
+msgstr "Выберите день и время недельного напоминания."
+
+msgid "Select the recurrence days."
+msgstr "Выберите дни повторения."
+
+msgid "Selected week"
+msgstr "Выбранная неделя"
+
+msgid "Send at"
+msgstr "Время отправки"
+
+msgid "Send on"
+msgstr "День отправки"
+
+msgid "Sent to the WordPress administrator email. No email is sent until you select a time and enable reminders."
+msgstr "Отправляется на электронную почту администратора WordPress. До выбора времени и включения письма не отправляются."
+
+msgid "September"
+msgstr "Сентябрь"
+
+msgid "Sermons"
+msgstr "Проповеди"
+
+msgid "Service"
+msgstr "Богослужение"
+
+msgid "Service change for"
+msgstr "Изменение службы за"
+
+msgid "Service date and time"
+msgstr "Дата и время службы"
+
+msgid "Service dates remain in WordPress. Feasts, liturgical marks and icons are loaded from the public calendar API and cached temporarily on this site."
+msgstr "Даты служб остаются в WordPress. Праздники, уставные знаки и иконы загружаются из публичного календарного API и временно сохраняются на сайте."
+
+msgid "Service description"
+msgstr "Описание богослужения"
+
+msgid "Service details"
+msgstr "Подробнее о богослужении"
+
+msgid "Service place"
+msgstr "Место служения"
+
+msgid "Service places"
+msgstr "Места служения"
+
+msgid "Service places (select all that apply)"
+msgstr "Места служения (можно выбрать несколько)"
+
+msgid "Service schedule"
+msgstr "Расписание богослужений"
+
 msgid "Service schedule with week, month and list views."
 msgstr "Расписание богослужений: неделя, месяц или список."
+
+msgid "Service scheduling"
+msgstr "Расписание службы"
+
+msgid "Service type"
+msgstr "Тип службы"
+
+msgid "Services"
+msgstr "Богослужения"
+
+msgid "Services: %d"
+msgstr "Богослужений: %d"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Short name"
+msgstr "Краткое название"
 
 msgid "Shortcode"
 msgstr "Шорткод"
@@ -337,8 +649,203 @@ msgstr "Шорткод"
 msgid "Shortcodes and blocks"
 msgstr "Шорткоды и блоки"
 
+msgid "Show"
+msgstr "Показать"
+
+msgid "Show a fallback image when the day icon is unavailable"
+msgstr "Показывать запасной образ, если иконы дня нет"
+
+msgid "Show demo preview"
+msgstr "Показать состав демо"
+
+msgid "Show the calendar day icon"
+msgstr "Показывать икону дня из календаря"
+
+msgid "Site sections"
+msgstr "Разделы сайта"
+
+msgid "Skip this date"
+msgstr "Пропустить эту дату"
+
+msgid "Start time"
+msgstr "Начало"
+
+msgid "Sun"
+msgstr "Вс"
+
+msgid "Sunday"
+msgstr "Воскресенье"
+
+msgid "Sunday: Resurrection of Christ"
+msgstr "Воскресенье: Воскресение Христово"
+
+msgid "The Savior — Christ Pantocrator"
+msgstr "Спаситель — Христос Вседержитель"
+
+msgid "The automatic color follows the calendar for each date. A date-specific exception takes priority."
+msgstr "Автоматический цвет определяется по календарю для каждой даты. Исключение на дату имеет приоритет."
+
+msgid "The calendar is temporarily unavailable."
+msgstr "Календарь временно недоступен."
+
+msgid "The calendar is temporarily unavailable. You can fill in the schedule manually."
+msgstr "Календарь временно недоступен. Расписание можно заполнить вручную."
+
+msgid "The calendar returned invalid data."
+msgstr "Календарь вернул некорректные данные."
+
+msgid "The calendar service did not return a successful response."
+msgstr "Календарный сервис не ответил успешно."
+
+msgid "The calendar service is temporarily unavailable."
+msgstr "Календарный сервис временно недоступен."
+
+msgid "The day icon is unavailable."
+msgstr "Икона дня недоступна."
+
+msgid "The end time does not exist because of a clock change."
+msgstr "Время окончания не существует из-за перевода часов."
+
+msgid "The icon is determined automatically for each service date. You choose the time and place."
+msgstr "Икона определяется автоматически для каждой даты службы. Время и место выбираете вы."
+
+msgid "The import creates published demo pages, posts, images and a separate menu. It does not send messages, enable payment services, install plugins or contact an external service."
+msgstr "Импорт создаёт опубликованные демо-страницы, записи, изображения и отдельное меню. Он не отправляет сообщения, не включает платёжные сервисы, не устанавливает плагины и не обращается к внешним сервисам."
+
+msgid "The import did not finish. Saved demo items remain; repeat the import to resume without duplicating them."
+msgstr "Импорт не завершился. Созданные демо-материалы сохранены; повторите импорт, чтобы продолжить без дубликатов."
+
+msgid "The mail system did not confirm sending."
+msgstr "Почтовая служба не подтвердила отправку."
+
 msgid "The next upcoming service."
 msgstr "Ближайшее предстоящее богослужение."
+
+msgid "The original exception date is duplicated."
+msgstr "Исходная дата исключения повторяется."
+
+msgid "The previous schedule has been retained."
+msgstr "Предыдущее расписание сохранено."
+
+msgid "The reminder was passed to the WordPress mail system."
+msgstr "Напоминание передано почтовой службе WordPress."
+
+msgid "The service was not saved. Return to the form and correct the error."
+msgstr "Богослужение не сохранено. Вернитесь к форме и исправьте ошибку."
+
+msgid "The title is already filled in. Clear it first to use the suggestion."
+msgstr "Название уже заполнено. Чтобы использовать подсказку, сначала очистите его."
+
+msgid "There are no great feasts in the coming week."
+msgstr "На ближайшую неделю великих праздников нет."
+
+msgid "There are no great feasts on this date."
+msgstr "Великих праздников на эту дату нет."
+
+msgid "There is no clear recommendation. Select a color manually."
+msgstr "Однозначной рекомендации нет. Выберите цвет вручную."
+
+msgid "These images are displayed separately from the description, in the Places block and the schedule for this place."
+msgstr "Эти изображения выводятся отдельно от описания: в блоке «Места служения» и расписании этого места."
+
+msgid "This changes the front-page selection, not the content of your current homepage. Filled fields and assigned menus remain unchanged. You can restore the previous front page under Settings > Reading."
+msgstr "Будет изменён выбор главной страницы. Содержимое вашей текущей главной, заполненные поля и назначенные меню сохранятся. Прежнюю главную можно вернуть в разделе «Настройки → Чтение»."
+
+msgid "This local time does not exist because of a clock change."
+msgstr "Это местное время не существует из-за перевода часов."
+
+msgid "Thu"
+msgstr "Чт"
+
+msgid "Thursday"
+msgstr "Четверг"
+
+msgid "Time zone (leave empty to use WordPress time zone)"
+msgstr "Часовой пояс (оставьте пустым, чтобы использовать часовой пояс WordPress)"
+
+msgid "Time zone (leave empty to use the place or parish time zone)"
+msgstr "Часовой пояс (пусто — пояс места или прихода)"
+
+msgid "Time zone and time details"
+msgstr "Часовой пояс и особенности времени"
+
+msgid "Today"
+msgstr "Сегодня"
+
+msgid "Too many exceptions."
+msgstr "Слишком много исключений."
+
+msgid "Tue"
+msgstr "Вт"
+
+msgid "Tuesday"
+msgstr "Вторник"
+
+msgid "Type / recurrence"
+msgstr "Тип / повторение"
+
+msgid "Unknown calendar request."
+msgstr "Неизвестный календарный запрос."
+
+msgid "Upcoming service"
+msgstr "Ближайшая служба"
+
+msgid "Upcoming services"
+msgstr "Ближайшие богослужения"
+
+msgid "Use recommended color"
+msgstr "Использовать рекомендованный"
+
+msgid "Use selected images"
+msgstr "Использовать выбранные изображения"
+
+msgid "Use the demo homepage. Fill empty parish/theme fields and page links; assign the demo menu only if the primary menu is unassigned."
+msgstr "Использовать демо как главную. Заполнить пустые поля прихода/темы и ссылки на страницы; назначить демо-меню, только если основное меню не назначено."
+
+msgid "Use the feast name"
+msgstr "Использовать название праздника"
+
+msgid "Vestment color"
+msgstr "Цвет облачения"
+
+msgid "Vestment color for this date"
+msgstr "Цвет облачения на эту дату"
+
+msgid "View created homepage"
+msgstr "Посмотреть созданную главную"
+
+msgid "Violet"
+msgstr "Фиолетовый"
+
+msgid "Website"
+msgstr "Сайт"
+
+msgid "Wed"
+msgstr "Ср"
+
+msgid "Wednesday"
+msgstr "Среда"
+
+msgid "Week"
+msgstr "Неделя"
+
+msgid "Weekdays: selected fallback image (built-in: the Savior)"
+msgstr "Будни: выбранный запасной образ (встроенный — Спаситель)"
+
+msgid "Weekly feast reminder"
+msgstr "Недельное напоминание о праздниках"
+
+msgid "When and where the service takes place"
+msgstr "Когда и где состоится богослужение"
+
+msgid "White"
+msgstr "Белый"
+
+msgid "Without Schedule, the demo includes an ordinary editable schedule page. No plugin is required for the page content."
+msgstr "Без плагина расписания демо содержит обычную редактируемую страницу с расписанием. Для её содержимого плагины не нужны."
+
+msgid "You do not have permission to import this demo."
+msgstr "У вас нет прав для импорта этих демо-данных."
 
 msgid "limit: number of services, 1–50; default 5."
 msgstr "limit: количество богослужений от 1 до 50; по умолчанию 5."
@@ -348,11 +855,3 @@ msgstr "location: идентификатор места служения; 0 (п�
 
 msgid "view: week (default), month or list."
 msgstr "view: week (неделя, по умолчанию), month (месяц) или list (список)."
-
-#: includes/class-directory.php
-msgid "Clergy rank"
-msgstr "Сан / должность"
-
-#: includes/class-directory.php
-msgid "Service places (select all that apply)"
-msgstr "Места служения (можно выбрать несколько)"

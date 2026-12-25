@@ -6,10 +6,10 @@ defined( 'ABSPATH' ) || exit;
 final class Calendar_Colors {
     private const API_COLORS = array( 'gold' => 'gold', 'white' => 'white', 'blue' => 'blue', 'red' => 'red', 'green' => 'green', 'violet' => 'purple', 'black' => 'black' );
     public static function labels(): array {
-        return array( 'auto' => __( 'Automatic calendar color', 'georg-kloster-prihod-schedule' ), '' => __( 'No highlighting', 'georg-kloster-prihod-schedule' ), 'white' => __( 'White', 'georg-kloster-prihod-schedule' ), 'red' => __( 'Red', 'georg-kloster-prihod-schedule' ), 'gold' => __( 'Gold / yellow', 'georg-kloster-prihod-schedule' ), 'green' => __( 'Green', 'georg-kloster-prihod-schedule' ), 'blue' => __( 'Blue', 'georg-kloster-prihod-schedule' ), 'purple' => __( 'Violet', 'georg-kloster-prihod-schedule' ), 'black' => __( 'Black', 'georg-kloster-prihod-schedule' ) );
+        return array( 'auto' => __( 'Automatic calendar color', 'georg-kloster-prihod-core' ), '' => __( 'No highlighting', 'georg-kloster-prihod-core' ), 'white' => __( 'White', 'georg-kloster-prihod-core' ), 'red' => __( 'Red', 'georg-kloster-prihod-core' ), 'gold' => __( 'Gold / yellow', 'georg-kloster-prihod-core' ), 'green' => __( 'Green', 'georg-kloster-prihod-core' ), 'blue' => __( 'Blue', 'georg-kloster-prihod-core' ), 'purple' => __( 'Violet', 'georg-kloster-prihod-core' ), 'black' => __( 'Black', 'georg-kloster-prihod-core' ) );
     }
     public static function validate( $color ): string {
-        if ( ! is_string( $color ) || ! array_key_exists( $color, self::labels() ) ) { throw new \InvalidArgumentException( __( 'Select a vestment color from the list.', 'georg-kloster-prihod-schedule' ) ); }
+        if ( ! is_string( $color ) || ! array_key_exists( $color, self::labels() ) ) { throw new \InvalidArgumentException( esc_html__( 'Select a vestment color from the list.', 'georg-kloster-prihod-core' ) ); }
         return $color;
     }
     /** Use the calendar provider's recommendation; do not infer a color from event titles. */
@@ -37,9 +37,9 @@ final class Calendar_Colors {
         return $result;
     }
     public static function field( string $name, string $selected, bool $persisted = false ): string {
-        $html = '<div class="gkpsch-color-control" data-gkpsch-color-control><label class="gkpsch-service-field">' . esc_html__( 'Vestment color', 'georg-kloster-prihod-schedule' ) . '<select name="' . esc_attr( $name ) . '" data-gkpsch-color data-persisted="' . ( $persisted ? '1' : '0' ) . '">';
+        $html = '<div class="gkpsch-color-control" data-gkpsch-color-control><label class="gkpsch-service-field">' . esc_html__( 'Vestment color', 'georg-kloster-prihod-core' ) . '<select name="' . esc_attr( $name ) . '" data-gkpsch-color data-persisted="' . ( $persisted ? '1' : '0' ) . '">';
         foreach ( self::labels() as $value => $label ) { $html .= '<option value="' . esc_attr( $value ) . '"' . selected( $selected, $value, false ) . '>' . esc_html( $label ) . '</option>'; }
-        $html .= '</select></label><span class="gkpsch-color-swatch" data-gkpsch-color-swatch aria-hidden="true"></span><p data-gkpsch-color-status role="status" aria-live="polite"></p><button type="button" class="button" data-gkpsch-use-color hidden>' . esc_html__( 'Use recommended color', 'georg-kloster-prihod-schedule' ) . '</button><div class="gkpsch-color-palette" aria-label="' . esc_attr__( 'Color samples', 'georg-kloster-prihod-schedule' ) . '">';
+        $html .= '</select></label><span class="gkpsch-color-swatch" data-gkpsch-color-swatch aria-hidden="true"></span><p data-gkpsch-color-status role="status" aria-live="polite"></p><button type="button" class="button" data-gkpsch-use-color hidden>' . esc_html__( 'Use recommended color', 'georg-kloster-prihod-core' ) . '</button><div class="gkpsch-color-palette" aria-label="' . esc_attr__( 'Color samples', 'georg-kloster-prihod-core' ) . '">';
         foreach ( self::labels() as $value => $label ) { if ( $value && 'auto' !== $value ) { $html .= '<span><i class="gkpsch-color-swatch" data-color="' . esc_attr( $value ) . '" aria-hidden="true"></i>' . esc_html( $label ) . '</span>'; } }
         return $html . '</div></div>';
     }
