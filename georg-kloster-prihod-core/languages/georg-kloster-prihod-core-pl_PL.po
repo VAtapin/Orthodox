@@ -1,0 +1,857 @@
+msgid ""
+msgstr "Language: pl_PL\nContent-Type: text/plain; charset=UTF-8\n"
+
+msgid "A confirmed day icon from the calendar API takes priority. If the API does not link an icon to the date, the Sunday or weekday fallback is used. The built-in weekday icon depicts the Savior; select another image from the media library for your church."
+msgstr "Pierwszeństwo ma potwierdzona ikona dnia z API kalendarza. Gdy do daty nie przypisano ikony, pojawi się obraz zastępczy na niedzielę lub dzień powszedni. Wbudowany obraz na dni powszednie przedstawia Zbawiciela. W razie potrzeby wybierz inny obraz z biblioteki mediów."
+
+msgid "A demo import is already running. Please try again later."
+msgstr "Import danych demonstracyjnych już trwa. Spróbuj ponownie później."
+
+msgid "A list of upcoming services."
+msgstr "Lista najbliższych nabożeństw."
+
+msgid "About"
+msgstr "O nas"
+
+msgid "Access denied."
+msgstr "Odmowa dostępu."
+
+msgid "Action"
+msgstr "Działanie"
+
+msgid "Activate Parish network-wide to replace a network-active Parish Schedule."
+msgstr "Włącz Parish w całej sieci, aby zastąpić Parish Schedule, jeśli jest aktywny w całej sieci."
+
+msgid "Add a service"
+msgstr "Dodaj nabożeństwo"
+
+msgid "Add a service place first"
+msgstr "Najpierw dodaj miejsce nabożeństw"
+
+msgid "Add an exception"
+msgstr "Dodaj wyjątek"
+
+msgid "Add three example services to Parish. Dates are illustrative and do not represent a real parish schedule."
+msgstr "Dodaj do Parish trzy przykładowe nabożeństwa. Daty mają charakter wyłącznie ilustracyjny."
+
+msgid "Address"
+msgstr "Adres"
+
+msgid "All places"
+msgstr "Wszystkie miejsca"
+
+msgid "An end time earlier than or equal to the start time means the following day. Recurring services at nonexistent local times are skipped during the spring clock change; the first occurrence is used during the autumn clock change."
+msgstr "Godzina zakończenia wcześniejsza lub równa godzinie rozpoczęcia oznacza następny dzień. Podczas zmiany czasu wiosną pomijane są nieistniejące godziny, a jesienią obowiązuje pierwsze wystąpienie."
+
+msgid "An exception must refer to an existing service date."
+msgstr "Wyjątek musi dotyczyć istniejącego terminu nabożeństwa."
+
+msgid "Apply selected demo options"
+msgstr "Zastosuj wybrane opcje demonstracyjne"
+
+msgid "April"
+msgstr "kwiecień"
+
+msgid "Ask a question"
+msgstr "Zadaj pytanie"
+
+msgid "August"
+msgstr "sierpień"
+
+msgid "Automatic calendar color"
+msgstr "Kolor z kalendarza"
+
+msgid "Basic details"
+msgstr "Podstawowe informacje"
+
+msgid "Before your visit"
+msgstr "Przed wizytą"
+
+msgid "Black"
+msgstr "Czarny"
+
+msgid "Blue"
+msgstr "Niebieski"
+
+msgid "Built-in image"
+msgstr "Wbudowany obraz"
+
+msgid "Calendar"
+msgstr "Kalendarz"
+
+msgid "Calendar profile"
+msgstr "Profil kalendarza"
+
+msgid "Calendar service"
+msgstr "Usługa kalendarza"
+
+msgid "Cancellation"
+msgstr "Odwołanie"
+
+msgid "Cancelled"
+msgstr "Odwołano"
+
+msgid "Cancelled dates: %1$d. Rescheduled: %2$d."
+msgstr "Odwołane terminy: %1$d. Przeniesione: %2$d."
+
+msgid "Cannot save the service"
+msgstr "Nie udało się zapisać nabożeństwa"
+
+msgid "Changes"
+msgstr "Zmiany"
+
+msgid "Chapel"
+msgstr "Kaplica"
+
+msgid "Check the recurrence and exceptions."
+msgstr "Sprawdź cykl powtarzania i wyjątki."
+
+msgid "Check the service date, time and place. Changes and cancellations are marked in the schedule."
+msgstr "Sprawdź datę, godzinę i miejsce nabożeństwa. Zmiany i odwołania oznaczono w harmonogramie."
+
+msgid "Check the service type, dates and times."
+msgstr "Sprawdź rodzaj nabożeństwa, daty i godziny."
+
+msgid "Checking the calendar…"
+msgstr "Sprawdzanie kalendarza…"
+
+msgid "Choose a logo and up to 24 photos from the media library."
+msgstr "Wybierz logo i do 24 zdjęć z biblioteki mediów."
+
+msgid "Choose a place logo"
+msgstr "Wybierz logo miejsca"
+
+msgid "Choose an icon"
+msgstr "Wybierz ikonę"
+
+msgid "Choose images"
+msgstr "Wybierz obrazy"
+
+msgid "Choose place photos"
+msgstr "Wybierz zdjęcia miejsca"
+
+msgid "Choose the content shown in the theme navigation and home page. Each language uses its linked WordPress translation."
+msgstr "Wybierz treści nawigacji i strony głównej motywu. Każdy język korzysta z powiązanego tłumaczenia WordPressa."
+
+msgid "Church"
+msgstr "Cerkiew"
+
+msgid "Clergy"
+msgstr "Duchowieństwo"
+
+msgid "Clergy member"
+msgstr "Duchowny"
+
+msgid "Clergy page"
+msgstr "Strona duchowieństwa"
+
+msgid "Clergy rank"
+msgstr "Godność duchowna"
+
+msgid "Color samples"
+msgstr "Próbki kolorów"
+
+msgid "Commemorations of the day"
+msgstr "Wspomnienia dnia"
+
+msgid "Confirm the demo import first."
+msgstr "Najpierw potwierdź import danych demonstracyjnych."
+
+msgid "Contact requests"
+msgstr "Zgłoszenia kontaktowe"
+
+msgid "Contacts"
+msgstr "Kontakt"
+
+msgid "Could not connect to the calendar service."
+msgstr "Nie udało się połączyć z usługą kalendarza."
+
+msgid "Count"
+msgstr "Liczba"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Date / recurrence start"
+msgstr "Data lub początek cyklu"
+
+msgid "Date-specific exceptions"
+msgstr "Wyjątki dla poszczególnych dat"
+
+msgid "Dates with a separate color: %d."
+msgstr "Terminy z osobnym kolorem: %d."
+
+msgid "December"
+msgstr "grudzień"
+
+msgid "Demo content"
+msgstr "Treści demonstracyjne"
+
+msgid "Demo content has been imported. Repeating the action will not duplicate items or overwrite your edits."
+msgstr "Treści demonstracyjne zaimportowano. Ponowny import nie powiela elementów ani nie nadpisuje zmian."
+
+msgid "Demo content language"
+msgstr "Język treści demonstracyjnych"
+
+msgid "Description"
+msgstr "Opis"
+
+msgid "Details"
+msgstr "Szczegóły"
+
+msgid "Directions"
+msgstr "Dojazd"
+
+msgid "Donations"
+msgstr "Darowizny"
+
+msgid "Edit demo page"
+msgstr "Edytuj stronę demonstracyjną"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Enable the weekly reminder"
+msgstr "Włącz cotygodniowe przypomnienie"
+
+msgid "End time (optional)"
+msgstr "Godzina zakończenia (opcjonalna)"
+
+msgid "English"
+msgstr "Angielski"
+
+msgid "Enter a date, time and place. For a recurring service, select the weekdays."
+msgstr "Podaj datę, godzinę i miejsce. W przypadku nabożeństw cyklicznych wybierz dni tygodnia."
+
+msgid "Enter a named time zone."
+msgstr "Podaj nazwę strefy czasowej."
+
+msgid "Example"
+msgstr "Przykład"
+
+msgid "Exception"
+msgstr "Wyjątek"
+
+msgid "Fallback schedule icons"
+msgstr "Ikony zastępcze w harmonogramie"
+
+msgid "Fasting:"
+msgstr "Post:"
+
+msgid "Feast and day icon"
+msgstr "Święto i ikona dnia"
+
+msgid "Feast day"
+msgstr "Dzień świąteczny"
+
+msgid "Feasts for the next seven days. Open the editor, select a time and place, and confirm the service."
+msgstr "Święta w najbliższych siedmiu dniach. Otwórz edytor, wybierz godzinę i miejsce, a następnie potwierdź nabożeństwo."
+
+msgid "February"
+msgstr "luty"
+
+msgid "First visit"
+msgstr "Pierwsza wizyta"
+
+msgid "Fri"
+msgstr "pt."
+
+msgid "Friday"
+msgstr "piątek"
+
+msgid "From %1$s to %2$s"
+msgstr "Od %1$s do %2$s"
+
+msgid "From %s, without an end date"
+msgstr "Od %s, bez daty końcowej"
+
+msgid "Georg-Kloster Prihod Core"
+msgstr "Georg-Kloster — Parafia"
+
+msgid "Gold / yellow"
+msgstr "Złoty lub żółty"
+
+msgid "Green"
+msgstr "Zielony"
+
+msgid "I understand that this creates fictional demonstration content on this site."
+msgstr "Rozumiem, że w witrynie zostaną utworzone fikcyjne treści demonstracyjne."
+
+msgid "Import an editable fictional parish and diocese. Photographs of Saint George Monastery are illustrations, not photographs of the fictional parish."
+msgstr "Zaimportuj edytowalną fikcyjną parafię i diecezję. Zdjęcia monasteru św. Jerzego służą wyłącznie jako ilustracje."
+
+msgid "Import demo content"
+msgstr "Importuj treści demonstracyjne"
+
+msgid "Insert a Shortcode block on a page and paste an example. Replace 123 with the ID shown in the service place edit URL (post=123). Omit location to include all places. The editor also provides equivalent Parish and Schedule blocks."
+msgstr "Dodaj na stronie blok „Krótki kod” i wklej przykład. Zastąp 123 identyfikatorem z adresu edycji miejsca (post=123). Pomiń location, aby uwzględnić wszystkie miejsca. Edytor zawiera także odpowiadające im bloki parafii i harmonogramu."
+
+msgid "Invalid calendar profile."
+msgstr "Nieprawidłowy profil kalendarza."
+
+msgid "Invalid date or nonexistent local rescheduling time."
+msgstr "Nieprawidłowa data lub nieistniejąca godzina lokalna nowego terminu."
+
+msgid "Invalid date."
+msgstr "Nieprawidłowa data."
+
+msgid "Invalid exception."
+msgstr "Nieprawidłowy wyjątek."
+
+msgid "Invalid exceptions."
+msgstr "Nieprawidłowe wyjątki."
+
+msgid "Invalid original date."
+msgstr "Nieprawidłowa pierwotna data."
+
+msgid "Invalid profile."
+msgstr "Nieprawidłowy profil."
+
+msgid "Invalid rescheduling time zone."
+msgstr "Nieprawidłowa strefa czasowa nowego terminu."
+
+msgid "Invalid schedule fields."
+msgstr "Nieprawidłowe pola harmonogramu."
+
+msgid "Invalid weekday."
+msgstr "Nieprawidłowy dzień tygodnia."
+
+msgid "Items to create: %1$d pages, %2$d posts, %3$d images. Existing content is kept."
+msgstr "Elementy do utworzenia: strony (%1$d), wpisy (%2$d) i obrazy (%3$d). Istniejące treści pozostaną bez zmian."
+
+msgid "January"
+msgstr "styczeń"
+
+msgid "July"
+msgstr "lipiec"
+
+msgid "June"
+msgstr "czerwiec"
+
+msgid "Last recurrence date (optional)"
+msgstr "Ostatni termin cyklu (opcjonalny)"
+
+msgid "List"
+msgstr "Lista"
+
+msgid "Liturgy"
+msgstr "Liturgia"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Manage places"
+msgstr "Zarządzaj miejscami"
+
+msgid "Manage services"
+msgstr "Zarządzaj nabożeństwami"
+
+msgid "March"
+msgstr "marzec"
+
+msgid "May"
+msgstr "maj"
+
+msgid "Mon"
+msgstr "pon."
+
+msgid "Monastery"
+msgstr "Monaster"
+
+msgid "Monday"
+msgstr "poniedziałek"
+
+msgid "Month"
+msgstr "Miesiąc"
+
+msgid "Name"
+msgstr "Nazwa"
+
+msgid "New date"
+msgstr "Nowa data"
+
+msgid "New end time"
+msgstr "Nowa godzina zakończenia"
+
+msgid "New start time"
+msgstr "Nowa godzina rozpoczęcia"
+
+msgid "News"
+msgstr "Aktualności"
+
+msgid "Next period"
+msgstr "Następny okres"
+
+msgid "Next service"
+msgstr "Najbliższe nabożeństwo"
+
+msgid "No highlighting"
+msgstr "Bez wyróżnienia"
+
+msgid "No parameters."
+msgstr "Brak parametrów."
+
+msgid "No services are listed for the selected period."
+msgstr "W wybranym okresie nie zaplanowano nabożeństw."
+
+msgid "No services are listed for this date."
+msgstr "W tym dniu nie zaplanowano nabożeństw."
+
+msgid "No upcoming service is listed yet."
+msgstr "Nie zaplanowano jeszcze żadnego nabożeństwa."
+
+msgid "Not configured"
+msgstr "Nie skonfigurowano"
+
+msgid "November"
+msgstr "listopad"
+
+msgid "October"
+msgstr "październik"
+
+msgid "One-time"
+msgstr "Jednorazowo"
+
+msgid "Organisation type"
+msgstr "Rodzaj organizacji"
+
+msgid "Original date"
+msgstr "Pierwotna data"
+
+msgid "Pages included in the demo"
+msgstr "Strony zawarte w wersji demonstracyjnej"
+
+msgid "Parameters"
+msgstr "Parametry"
+
+msgid "Parish"
+msgstr "Parafia"
+
+msgid "Parish address, phone, email and website."
+msgstr "Adres, telefon, e-mail i witryna parafii."
+
+msgid "Parish contacts"
+msgstr "Dane kontaktowe parafii"
+
+msgid "Parish name and description."
+msgstr "Nazwa i opis parafii."
+
+msgid "Parish profile"
+msgstr "Profil parafii"
+
+msgid "Parish profile, clergy, service places and service schedules for WordPress."
+msgstr "Profil parafii, duchowieństwo, miejsca i harmonogramy nabożeństw dla WordPressa."
+
+msgid "Parish: this week's feasts"
+msgstr "Parafia: święta w tym tygodniu"
+
+msgid "Period"
+msgstr "Okres"
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Photo gallery"
+msgstr "Galeria zdjęć"
+
+msgid "Photos"
+msgstr "Zdjęcia"
+
+msgid "Place"
+msgstr "Miejsce"
+
+msgid "Place ID (0 for all)"
+msgstr "Identyfikator miejsca (0 oznacza wszystkie)"
+
+msgid "Place after rescheduling"
+msgstr "Miejsce po zmianie terminu"
+
+msgid "Place logo and photos"
+msgstr "Logo i zdjęcia miejsca"
+
+msgid "Places"
+msgstr "Miejsca"
+
+msgid "Previous period"
+msgstr "Poprzedni okres"
+
+msgid "Print"
+msgstr "Drukuj"
+
+msgid "Publication date"
+msgstr "Data publikacji"
+
+msgid "Published clergy profiles."
+msgstr "Opublikowane profile duchownych."
+
+msgid "Published service places with logos and photos."
+msgstr "Opublikowane miejsca nabożeństw wraz z logo i zdjęciami."
+
+msgid "Recommendation: %1$s — %2$s. You can change the color."
+msgstr "Zalecenie: %1$s — %2$s. Możesz zmienić kolor."
+
+msgid "Recurrence"
+msgstr "Powtarzanie"
+
+msgid "Recurring"
+msgstr "Cyklicznie"
+
+msgid "Red"
+msgstr "Czerwony"
+
+msgid "Remove exception"
+msgstr "Usuń wyjątek"
+
+msgid "Remove images"
+msgstr "Usuń obrazy"
+
+msgid "Reschedule / change time"
+msgstr "Zmień termin lub godzinę"
+
+msgid "Rescheduled from %s"
+msgstr "Przeniesiono z %s"
+
+msgid "Resurrection of Christ — Descent into Hades"
+msgstr "Zmartwychwstanie Chrystusa — zstąpienie do otchłani"
+
+msgid "Russian"
+msgstr "Rosyjski"
+
+msgid "Sat"
+msgstr "sob."
+
+msgid "Saturday"
+msgstr "sobota"
+
+msgid "Save calendar service"
+msgstr "Zapisz nabożeństwo w kalendarzu"
+
+msgid "Save sections"
+msgstr "Zapisz sekcje"
+
+msgid "Schedule"
+msgstr "Harmonogram"
+
+msgid "Schedule changes"
+msgstr "Zmiany w harmonogramie"
+
+msgid "Schedule period"
+msgstr "Okres harmonogramu"
+
+msgid "Schedule settings"
+msgstr "Ustawienia harmonogramu"
+
+msgid "Schedule view"
+msgstr "Widok harmonogramu"
+
+msgid "Select a place"
+msgstr "Wybierz miejsce"
+
+msgid "Select a service place before saving."
+msgstr "Przed zapisaniem wybierz miejsce nabożeństwa."
+
+msgid "Select a vestment color from the list."
+msgstr "Wybierz kolor szat liturgicznych z listy."
+
+msgid "Select an existing service place."
+msgstr "Wybierz istniejące miejsce nabożeństw."
+
+msgid "Select an image from the media library."
+msgstr "Wybierz obraz z biblioteki mediów."
+
+msgid "Select cancellation or rescheduling."
+msgstr "Wybierz odwołanie lub zmianę terminu."
+
+msgid "Select content"
+msgstr "Wybierz treści"
+
+msgid "Select image attachments only."
+msgstr "Wybierz wyłącznie załączniki graficzne."
+
+msgid "Select the day and time for the weekly reminder."
+msgstr "Wybierz dzień i godzinę cotygodniowego przypomnienia."
+
+msgid "Select the recurrence days."
+msgstr "Wybierz dni powtarzania."
+
+msgid "Selected week"
+msgstr "Wybrany tydzień"
+
+msgid "Send at"
+msgstr "Godzina wysyłki"
+
+msgid "Send on"
+msgstr "Dzień wysyłki"
+
+msgid "Sent to the WordPress administrator email. No email is sent until you select a time and enable reminders."
+msgstr "Wiadomość jest wysyłana na adres administratora WordPressa dopiero po wybraniu godziny i włączeniu przypomnień."
+
+msgid "September"
+msgstr "wrzesień"
+
+msgid "Sermons"
+msgstr "Kazania"
+
+msgid "Service"
+msgstr "Nabożeństwo"
+
+msgid "Service change for"
+msgstr "Zmiana nabożeństwa w dniu"
+
+msgid "Service date and time"
+msgstr "Data i godzina nabożeństwa"
+
+msgid "Service dates remain in WordPress. Feasts, liturgical marks and icons are loaded from the public calendar API and cached temporarily on this site."
+msgstr "Terminy nabożeństw pozostają w WordPressie. Święta, oznaczenia liturgiczne i ikony są pobierane z publicznego API kalendarza i przechowywane tymczasowo w witrynie."
+
+msgid "Service description"
+msgstr "Opis nabożeństwa"
+
+msgid "Service details"
+msgstr "Szczegóły nabożeństwa"
+
+msgid "Service place"
+msgstr "Miejsce nabożeństwa"
+
+msgid "Service places"
+msgstr "Miejsca nabożeństw"
+
+msgid "Service places (select all that apply)"
+msgstr "Miejsca nabożeństw (można wybrać kilka)"
+
+msgid "Service schedule"
+msgstr "Harmonogram nabożeństw"
+
+msgid "Service schedule with week, month and list views."
+msgstr "Harmonogram nabożeństw z widokiem tygodnia, miesiąca i listy."
+
+msgid "Service scheduling"
+msgstr "Planowanie nabożeństw"
+
+msgid "Service type"
+msgstr "Rodzaj nabożeństwa"
+
+msgid "Services"
+msgstr "Nabożeństwa"
+
+msgid "Services: %d"
+msgstr "Nabożeństwa: %d"
+
+msgid "Settings"
+msgstr "Ustawienia"
+
+msgid "Short name"
+msgstr "Nazwa skrócona"
+
+msgid "Shortcode"
+msgstr "Krótki kod"
+
+msgid "Shortcodes and blocks"
+msgstr "Krótkie kody i bloki"
+
+msgid "Show"
+msgstr "Pokaż"
+
+msgid "Show a fallback image when the day icon is unavailable"
+msgstr "Pokaż obraz zastępczy, gdy nie ma ikony dnia"
+
+msgid "Show demo preview"
+msgstr "Pokaż podgląd wersji demonstracyjnej"
+
+msgid "Show the calendar day icon"
+msgstr "Pokaż ikonę dnia z kalendarza"
+
+msgid "Site sections"
+msgstr "Sekcje witryny"
+
+msgid "Skip this date"
+msgstr "Pomiń tę datę"
+
+msgid "Start time"
+msgstr "Godzina rozpoczęcia"
+
+msgid "Sun"
+msgstr "niedz."
+
+msgid "Sunday"
+msgstr "niedziela"
+
+msgid "Sunday: Resurrection of Christ"
+msgstr "Niedziela: Zmartwychwstanie Chrystusa"
+
+msgid "The Savior — Christ Pantocrator"
+msgstr "Zbawiciel — Chrystus Pantokrator"
+
+msgid "The automatic color follows the calendar for each date. A date-specific exception takes priority."
+msgstr "Kolor jest dobierany automatycznie według kalendarza. Wyjątek dla danej daty ma pierwszeństwo."
+
+msgid "The calendar is temporarily unavailable."
+msgstr "Kalendarz jest chwilowo niedostępny."
+
+msgid "The calendar is temporarily unavailable. You can fill in the schedule manually."
+msgstr "Kalendarz jest chwilowo niedostępny. Możesz uzupełnić harmonogram ręcznie."
+
+msgid "The calendar returned invalid data."
+msgstr "Kalendarz zwrócił nieprawidłowe dane."
+
+msgid "The calendar service did not return a successful response."
+msgstr "Usługa kalendarza nie zwróciła poprawnej odpowiedzi."
+
+msgid "The calendar service is temporarily unavailable."
+msgstr "Usługa kalendarza jest chwilowo niedostępna."
+
+msgid "The day icon is unavailable."
+msgstr "Ikona dnia jest niedostępna."
+
+msgid "The end time does not exist because of a clock change."
+msgstr "Godzina zakończenia nie istnieje z powodu zmiany czasu."
+
+msgid "The icon is determined automatically for each service date. You choose the time and place."
+msgstr "Ikona jest dobierana automatycznie dla każdej daty nabożeństwa. Godzinę i miejsce wybierasz samodzielnie."
+
+msgid "The import creates published demo pages, posts, images and a separate menu. It does not send messages, enable payment services, install plugins or contact an external service."
+msgstr "Import publikuje przykładowe strony, wpisy, obrazy i osobne menu. Nie wysyła wiadomości, nie włącza płatności, nie instaluje wtyczek ani nie łączy się z usługami zewnętrznymi."
+
+msgid "The import did not finish. Saved demo items remain; repeat the import to resume without duplicating them."
+msgstr "Import nie został zakończony. Zapisane treści demonstracyjne pozostają dostępne. Powtórz import, aby kontynuować bez duplikatów."
+
+msgid "The mail system did not confirm sending."
+msgstr "System pocztowy nie potwierdził wysyłki."
+
+msgid "The next upcoming service."
+msgstr "Najbliższe nabożeństwo."
+
+msgid "The original exception date is duplicated."
+msgstr "Pierwotna data wyjątku występuje więcej niż raz."
+
+msgid "The previous schedule has been retained."
+msgstr "Zachowano poprzedni harmonogram."
+
+msgid "The reminder was passed to the WordPress mail system."
+msgstr "Przypomnienie przekazano do systemu pocztowego WordPressa."
+
+msgid "The service was not saved. Return to the form and correct the error."
+msgstr "Nie zapisano nabożeństwa. Wróć do formularza i popraw błąd."
+
+msgid "The title is already filled in. Clear it first to use the suggestion."
+msgstr "Tytuł jest już wpisany. Wyczyść pole, aby użyć sugestii."
+
+msgid "There are no great feasts in the coming week."
+msgstr "W nadchodzącym tygodniu nie ma wielkich świąt."
+
+msgid "There are no great feasts on this date."
+msgstr "W tym dniu nie ma wielkich świąt."
+
+msgid "There is no clear recommendation. Select a color manually."
+msgstr "Nie ma jednoznacznego zalecenia. Wybierz kolor ręcznie."
+
+msgid "These images are displayed separately from the description, in the Places block and the schedule for this place."
+msgstr "Obrazy są wyświetlane osobno od opisu, w bloku miejsc i harmonogramie dla tego miejsca."
+
+msgid "This changes the front-page selection, not the content of your current homepage. Filled fields and assigned menus remain unchanged. You can restore the previous front page under Settings > Reading."
+msgstr "Zmienia się wybór strony głównej. Treść dotychczasowej strony, wypełnione pola i przypisane menu pozostają bez zmian. Poprzednią stronę główną można przywrócić w sekcji Ustawienia → Czytanie."
+
+msgid "This local time does not exist because of a clock change."
+msgstr "Ta godzina lokalna nie istnieje z powodu zmiany czasu."
+
+msgid "Thu"
+msgstr "czw."
+
+msgid "Thursday"
+msgstr "czwartek"
+
+msgid "Time zone (leave empty to use WordPress time zone)"
+msgstr "Strefa czasowa (puste pole oznacza strefę WordPressa)"
+
+msgid "Time zone (leave empty to use the place or parish time zone)"
+msgstr "Strefa czasowa (puste pole oznacza strefę miejsca lub parafii)"
+
+msgid "Time zone and time details"
+msgstr "Strefa czasowa i godzina"
+
+msgid "Today"
+msgstr "Dzisiaj"
+
+msgid "Too many exceptions."
+msgstr "Zbyt wiele wyjątków."
+
+msgid "Tue"
+msgstr "wt."
+
+msgid "Tuesday"
+msgstr "wtorek"
+
+msgid "Type / recurrence"
+msgstr "Rodzaj i powtarzanie"
+
+msgid "Unknown calendar request."
+msgstr "Nieznane żądanie kalendarza."
+
+msgid "Upcoming service"
+msgstr "Zbliżające się nabożeństwo"
+
+msgid "Upcoming services"
+msgstr "Najbliższe nabożeństwa"
+
+msgid "Use recommended color"
+msgstr "Użyj zalecanego koloru"
+
+msgid "Use selected images"
+msgstr "Użyj wybranych obrazów"
+
+msgid "Use the demo homepage. Fill empty parish/theme fields and page links; assign the demo menu only if the primary menu is unassigned."
+msgstr "Użyj przykładowej strony głównej. Uzupełnij puste pola parafii, motywu i odnośniki do stron. Przypisz przykładowe menu tylko wtedy, gdy nie przypisano menu głównego."
+
+msgid "Use the feast name"
+msgstr "Użyj nazwy święta"
+
+msgid "Vestment color"
+msgstr "Kolor szat liturgicznych"
+
+msgid "Vestment color for this date"
+msgstr "Kolor szat liturgicznych dla tej daty"
+
+msgid "View created homepage"
+msgstr "Wyświetl utworzoną stronę główną"
+
+msgid "Violet"
+msgstr "Fioletowy"
+
+msgid "Website"
+msgstr "Witryna"
+
+msgid "Wed"
+msgstr "śr."
+
+msgid "Wednesday"
+msgstr "środa"
+
+msgid "Week"
+msgstr "Tydzień"
+
+msgid "Weekdays: selected fallback image (built-in: the Savior)"
+msgstr "Dni powszednie: wybrany obraz zastępczy (wbudowany: Zbawiciel)"
+
+msgid "Weekly feast reminder"
+msgstr "Cotygodniowe przypomnienie o świętach"
+
+msgid "When and where the service takes place"
+msgstr "Kiedy i gdzie odbywa się nabożeństwo"
+
+msgid "White"
+msgstr "Biały"
+
+msgid "Without Schedule, the demo includes an ordinary editable schedule page. No plugin is required for the page content."
+msgstr "Bez modułu harmonogramu wersja demonstracyjna zawiera zwykłą edytowalną stronę z harmonogramem. Treść strony nie wymaga dodatkowej wtyczki."
+
+msgid "You do not have permission to import this demo."
+msgstr "Nie masz uprawnień do importowania tych treści demonstracyjnych."
+
+msgid "limit: number of services, 1–50; default 5."
+msgstr "limit: liczba nabożeństw, 1–50. Wartość domyślna: 5."
+
+msgid "location: service place ID; 0 (default) includes all published places."
+msgstr "location: identyfikator miejsca nabożeństw. Wartość 0 (domyślna) uwzględnia wszystkie opublikowane miejsca."
+
+msgid "view: week (default), month or list."
+msgstr "view: week (domyślnie), month lub list."

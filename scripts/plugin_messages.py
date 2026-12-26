@@ -8,7 +8,7 @@ from compile_po import compile_mo, read_catalog
 
 ROOT = Path(__file__).resolve().parent.parent
 PLUGINS = {
-    'georg-kloster-parish': 'gkpc-blocks',
+    'georg-kloster-prihod-core': 'gkpc-blocks',
     'georg-kloster-connect-hub': 'gkps-blocks',
 }
 
@@ -19,13 +19,13 @@ def plugin_folder(domain: str) -> Path:
 
 def script_catalogs(domain: str, handle: str) -> dict[str, str]:
     scripts = {handle: 'assets/blocks.js'}
-    if domain == 'georg-kloster-parish':
+    if domain == 'georg-kloster-prihod-core':
         scripts['gkpsch-blocks'] = 'schedule/assets/blocks.js'
     return scripts
 
 
 def plugin_locales(domain: str) -> tuple[str, ...]:
-    return ('ru_RU', 'de_DE', 'pl_PL') if domain == 'georg-kloster-parish' else ('ru_RU', 'de_DE')
+    return ('ru_RU', 'de_DE', 'pl_PL') if domain == 'georg-kloster-prihod-core' else ('ru_RU', 'de_DE')
 
 
 def source_messages(domain: str, javascript_only: bool = False) -> dict[str, list[str]]:
