@@ -18,17 +18,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python tests/plugin-i18n-check.py --only georg-kloster-prihod-core
-      - run: node --check georg-kloster-prihod-core/assets/place-media.js
+      - run: python tests/plugin-i18n-check.py --only georg-kloster-parish
+      - run: node --check georg-kloster-parish/assets/place-media.js
       - run: node tests/schedule-admin-validation.js
       - run: python scripts/package.py --only parish-core
-      - run: unzip -q 'build/georg-kloster-prihod-core-*.zip' -d "$RUNNER_TEMP/parish-package"
+      - run: unzip -q 'build/georg-kloster-parish-*.zip' -d "$RUNNER_TEMP/parish-package"
       - name: Set Parish test versions
         env:
           TEST_WP: ${{ matrix.wp }}
           TEST_PHP: ${{ matrix.php }}
         run: node -e "const fs=require('fs'); const b=JSON.parse(fs.readFileSync('tests/parish-merge-blueprint.json')); b.preferredVersions={wp:process.env.TEST_WP,php:process.env.TEST_PHP}; fs.writeFileSync(process.env.RUNNER_TEMP+'/parish-blueprint.json',JSON.stringify(b));"
-      - run: npx --yes @wp-playground/cli@3.1.57 run-blueprint --mount-dir "$RUNNER_TEMP/parish-package/georg-kloster-prihod-core" /wordpress/wp-content/plugins/georg-kloster-prihod-core --mount-dir ./tests /wordpress/wp-content/plugins/prihod-tests --blueprint "$RUNNER_TEMP/parish-blueprint.json"
+      - run: npx --yes @wp-playground/cli@3.1.57 run-blueprint --mount-dir "$RUNNER_TEMP/parish-package/georg-kloster-parish" /wordpress/wp-content/plugins/georg-kloster-parish --mount-dir ./tests /wordpress/wp-content/plugins/prihod-tests --blueprint "$RUNNER_TEMP/parish-blueprint.json"
   connect-hub:
     runs-on: ubuntu-latest
     strategy:

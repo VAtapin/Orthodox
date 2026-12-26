@@ -4,10 +4,10 @@ defined( 'ABSPATH' ) || exit;
 /** Optional integrations, never theme requirements or bundled plugin packages. */
 function prihod_theme_plugin_catalog(): array {
     return array(
-        'georg-kloster-prihod-core' => array(
+        'georg-kloster-parish' => array(
             'name' => __( 'Georg-Kloster Parish', 'georg-kloster-prihod' ),
             'description' => __( 'Parish profile, clergy, service places with logos and photos, service schedules and calendar. Publish with blocks or shortcodes using any theme.', 'georg-kloster-prihod' ),
-            'file' => 'georg-kloster-prihod-core/georg-kloster-prihod-core.php', 'page' => 'gkpc', 'capability' => 'manage_gkpc_profile', 'preview' => 'core.png',
+            'file' => 'georg-kloster-parish/georg-kloster-parish.php', 'legacy_file' => 'georg-kloster-prihod-core/georg-kloster-prihod-core.php', 'page' => 'gkpc', 'capability' => 'manage_gkpc_profile', 'preview' => 'core.png',
         ),
         'georg-kloster-connect-hub' => array(
             'name' => __( 'Georg-Kloster Connect Hub', 'georg-kloster-prihod' ),
@@ -70,6 +70,9 @@ function prihod_theme_plugins_panel(): void {
         <div class="prihod-plugin-cards">
         <?php $count = 0; foreach ( prihod_theme_plugin_catalog() as $slug => $plugin ) :
             $file = $plugin['file'];
+            if ( isset( $plugin['legacy_file'] ) && ( is_plugin_active( $plugin['legacy_file'] ) || ( ! isset( $installed[ $file ] ) && isset( $installed[ $plugin['legacy_file'] ] ) ) ) ) {
+                $file = $plugin['legacy_file'];
+            }
             ++$count;
             $action = prihod_theme_plugin_action( $file, $installed );
             $preview = get_template_directory_uri() . '/assets/plugins/' . $plugin['preview'];

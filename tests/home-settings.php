@@ -124,7 +124,7 @@ $copy_config['sections']['hero']['eyebrow'] = '<script>bad</script>Owner';
 $check( ! str_contains( prihod_theme_home_sanitize( $copy_config, 'classic' )['sections']['hero']['eyebrow'], '<' ), 'Eyebrow accepts markup.' );
 
 // Second phase: activate Parish and its bundled Schedule without external API calls.
-$activated = activate_plugin( 'georg-kloster-prihod-core/georg-kloster-prihod-core.php' );
+$activated = activate_plugin( 'georg-kloster-parish/georg-kloster-parish.php' );
 if ( is_wp_error( $activated ) ) { throw new RuntimeException( $activated->get_error_message() ); }
 \GeorgKlosterPrihodCore\Schedule_Module::load();
 \GeorgKlosterPrihodCore\Directory::register();

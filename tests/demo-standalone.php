@@ -24,6 +24,6 @@ $walk = static function ( array $blocks ) use ( &$walk, $check ): void {
     }
 };
 $walk( parse_blocks( $content ) );
-deactivate_plugins( 'georg-kloster-prihod-core/georg-kloster-prihod-core.php' );
+deactivate_plugins( 'georg-kloster-parish/georg-kloster-parish.php' );
 $check( str_contains( do_blocks( $content ), 'wp-block-gallery' ) && str_contains( do_blocks( $content ), 'fictional' ), 'Imported page content disappears after disabling Core.' );
 echo 'DEMO_STANDALONE_OK ' . $checks;

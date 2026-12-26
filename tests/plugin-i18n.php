@@ -19,12 +19,12 @@ wp_set_current_user( get_users( array( 'role' => 'administrator', 'number' => 1 
 set_current_screen( 'dashboard' );
 $check( 'ru_RU' === determine_locale(), 'Russian locale was not selected: ' . get_locale() . '/' . determine_locale() . '/' . get_option( 'WPLANG' ) . ' plugins=' . wp_json_encode( get_option( 'active_plugins' ) ) );
 foreach ( array(
-    'georg-kloster-prihod-core' => array( 'Parish', 'Приход' ),
+    'georg-kloster-parish' => array( 'Parish', 'Приход' ),
     'georg-kloster-connect-hub' => array( 'Connect Hub', 'Коммуникации' ),
 ) as $domain => $pair ) {
     $check( $pair[1] === translate( $pair[0], $domain ), 'Bundled catalog did not load automatically: ' . $domain );
 }
-$check( 'Богослужения' === translate( 'Services', 'georg-kloster-prihod-core' ), 'Bundled schedule strings must use the Parish domain.' );
+$check( 'Богослужения' === translate( 'Services', 'georg-kloster-parish' ), 'Bundled schedule strings must use the Parish domain.' );
 foreach ( array( GKPC_FILE => 'Georg-Kloster — Приход', GKPS_FILE => 'Georg-Kloster — Коммуникации' ) as $file => $title ) {
     $data = get_plugin_data( $file );
     $check( $title === $data['Name'], 'Untranslated plugin name.' );
@@ -95,7 +95,7 @@ foreach ( $screens as $screen ) {
     preg_match_all( '/[А-Яа-яЁё][^<>]*/u', $english_ui, $unexpected );
     $check( ! $unexpected[0], 'Russian source text leaked into English ' . wp_json_encode( $screen[0] ) . ': ' . implode( ' | ', $unexpected[0] ) );
 }
-$check( 'Email reply' === translate( 'Email reply', 'georg-kloster-connect-hub' ) && 'Week' === translate( 'Week', 'georg-kloster-prihod-core' ), 'English source fallback missing.' );
+$check( 'Email reply' === translate( 'Email reply', 'georg-kloster-connect-hub' ) && 'Week' === translate( 'Week', 'georg-kloster-parish' ), 'English source fallback missing.' );
 foreach ( array( 'GeorgKlosterPrihodCore\\Blocks', 'GeorgKlosterPrihodSocial\\Blocks' ) as $help_class ) {
     ob_start(); $help_class::help(); $help = ob_get_clean();
     $check( str_contains( $help, 'Shortcodes and blocks' ) && ! preg_match( '/[А-Яа-яЁё]/u', $help ), 'English shortcode help is missing or contains Russian source text.' );

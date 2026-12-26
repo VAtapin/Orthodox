@@ -1,0 +1,33 @@
+{
+  "domain": "georg-kloster-parish",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "georg-kloster-parish",
+        "lang": "de_DE",
+        "plural-forms": "nplurals=2; plural=(n != 1);"
+      },
+      "Count": [
+        "Anzahl"
+      ],
+      "List": [
+        "Liste"
+      ],
+      "Month": [
+        "Monat"
+      ],
+      "Period": [
+        "Zeitraum"
+      ],
+      "Place ID (0 for all)": [
+        "Orts-ID (0 für alle)"
+      ],
+      "Settings": [
+        "Einstellungen"
+      ],
+      "Week": [
+        "Woche"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1142 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nX-Domain: georg-kloster-parish\n"
+
+#: schedule/includes/class-calendar-icons.php
+msgid "A confirmed day icon from the calendar API takes priority. If the API does not link an icon to the date, the Sunday or weekday fallback is used. The built-in weekday icon depicts the Savior; select another image from the media library for your church."
+msgstr ""
+
+#: includes/class-demo-importer.php
+msgid "A demo import is already running. Please try again later."
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "A list of upcoming services."
+msgstr ""
+
+#: includes/class-page-links.php
+msgid "About"
+msgstr ""
+
+#: includes/class-admin.php includes/class-place-media.php schedule/includes/class-admin.php
+msgid "Access denied."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Action"
+msgstr ""
+
+#: includes/class-schedule-module.php
+msgid "Activate Parish network-wide to replace a network-active Parish Schedule."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Add a service"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Add a service place first"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Add an exception"
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Add three example services to Parish. Dates are illustrative and do not represent a real parish schedule."
+msgstr ""
+
+#: includes/class-directory.php includes/class-profile.php
+msgid "Address"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "All places"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "An end time earlier than or equal to the start time means the following day. Recurring services at nonexistent local times are skipped during the spring clock change; the first occurrence is used during the autumn clock change."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "An exception must refer to an existing service date."
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Apply selected demo options"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "April"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Ask a question"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "August"
+msgstr ""
+
+#: schedule/includes/class-calendar-colors.php
+msgid "Automatic calendar color"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Basic details"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Before your visit"
+msgstr ""
+
+#: schedule/includes/class-calendar-colors.php
+msgid "Black"
+msgstr ""
+
+#: schedule/includes/class-calendar-colors.php
+msgid "Blue"
+msgstr ""
+
+#: schedule/includes/class-calendar-icons.php
+msgid "Built-in image"
+msgstr ""
+
+#: includes/class-page-links.php
+msgid "Calendar"
+msgstr ""
+
+#: schedule/includes/class-calendar-provider.php
+msgid "Calendar profile"
+msgstr ""
+
+#: schedule/includes/class-calendar-provider.php
+msgid "Calendar service"
+msgstr ""
+
+#: schedule/includes/class-public-view.php schedule/includes/class-schedule-admin.php
+msgid "Cancellation"
+msgstr ""
+
+#: schedule/includes/class-public-view.php schedule/includes/class-schedule-admin.php
+msgid "Cancelled"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Cancelled dates: %1$d. Rescheduled: %2$d."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Cannot save the service"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Changes"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Chapel"
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Check the recurrence and exceptions."
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Check the service date, time and place. Changes and cancellations are marked in the schedule."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Check the service type, dates and times."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Checking the calendar…"
+msgstr ""
+
+#: includes/class-place-media.php
+msgid "Choose a logo and up to 24 photos from the media library."
+msgstr ""
+
+#: includes/class-place-media.php
+msgid "Choose a place logo"
+msgstr ""
+
+#: schedule/includes/class-calendar-icons.php
+msgid "Choose an icon"
+msgstr ""
+
+#: includes/class-place-media.php
+msgid "Choose images"
+msgstr ""
+
+#: includes/class-place-media.php
+msgid "Choose place photos"
+msgstr ""
+
+#: includes/class-page-links.php
+msgid "Choose the content shown in the theme navigation and home page. Each language uses its linked WordPress translation."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Church"
+msgstr ""
+
+#: assets/blocks.js includes/class-blocks.php includes/class-directory.php
+msgid "Clergy"
+msgstr ""
+
+#: includes/class-directory.php
+msgid "Clergy member"
+msgstr ""
+
+#: includes/class-page-links.php
+msgid "Clergy page"
+msgstr ""
+
+#: includes/class-directory.php
+msgid "Clergy rank"
+msgstr ""
+
+#: schedule/includes/class-calendar-colors.php
+msgid "Color samples"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Commemorations of the day"
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Confirm the demo import first."
+msgstr ""
+
+#: includes/class-page-links.php
+msgid "Contact requests"
+msgstr ""
+
+#: includes/class-page-links.php
+msgid "Contacts"
+msgstr ""
+
+#: schedule/includes/class-calendar-provider.php
+msgid "Could not connect to the calendar service."
+msgstr ""
+
+#: schedule/assets/blocks.js
+msgid "Count"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Date"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Date / recurrence start"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Date-specific exceptions"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Dates with a separate color: %d."
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "December"
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Demo content"
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Demo content has been imported. Repeating the action will not duplicate items or overwrite your edits."
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Demo content language"
+msgstr ""
+
+#: includes/class-blocks.php includes/class-directory.php includes/class-profile.php
+msgid "Description"
+msgstr ""
+
+#: includes/class-directory.php
+msgid "Details"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Directions"
+msgstr ""
+
+#: includes/class-page-links.php
+msgid "Donations"
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Edit demo page"
+msgstr ""
+
+#: includes/class-directory.php includes/class-profile.php
+msgid "Email"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Enable the weekly reminder"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "End time (optional)"
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "English"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Enter a date, time and place. For a recurring service, select the weekdays."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Enter a named time zone."
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Example"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Exception"
+msgstr ""
+
+#: schedule/includes/class-calendar-icons.php
+msgid "Fallback schedule icons"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Fasting:"
+msgstr ""
+
+#: schedule/includes/class-schedule-calendar.php
+msgid "Feast and day icon"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Feast day"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Feasts for the next seven days. Open the editor, select a time and place, and confirm the service."
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "February"
+msgstr ""
+
+#: includes/class-page-links.php schedule/includes/class-public-view.php
+msgid "First visit"
+msgstr ""
+
+#: schedule/includes/class-public-view.php schedule/includes/class-schedule-admin.php
+msgid "Fri"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Friday"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "From %1$s to %2$s"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "From %s, without an end date"
+msgstr ""
+
+#: georg-kloster-parish.php
+msgid "Georg-Kloster Parish"
+msgstr ""
+
+#: schedule/includes/class-calendar-colors.php
+msgid "Gold / yellow"
+msgstr ""
+
+#: schedule/includes/class-calendar-colors.php
+msgid "Green"
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "I understand that this creates fictional demonstration content on this site."
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Import an editable fictional parish and diocese. Photographs of Saint George Monastery are illustrations, not photographs of the fictional parish."
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Import demo content"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Insert a Shortcode block on a page and paste an example. Replace 123 with the ID shown in the service place edit URL (post=123). Omit location to include all places. The editor also provides equivalent Parish and Schedule blocks."
+msgstr ""
+
+#: schedule/includes/class-calendar-provider.php
+msgid "Invalid calendar profile."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Invalid date or nonexistent local rescheduling time."
+msgstr ""
+
+#: schedule/includes/class-calendar-adapter.php
+msgid "Invalid date."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Invalid exception."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Invalid exceptions."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Invalid original date."
+msgstr ""
+
+#: includes/class-profile.php
+msgid "Invalid profile."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Invalid rescheduling time zone."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Invalid schedule fields."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Invalid weekday."
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Items to create: %1$d pages, %2$d posts, %3$d images. Existing content is kept."
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "January"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "July"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "June"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Last recurrence date (optional)"
+msgstr ""
+
+#: schedule/assets/blocks.js schedule/includes/class-public-view.php
+msgid "List"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Liturgy"
+msgstr ""
+
+#: includes/class-place-media.php
+msgid "Logo"
+msgstr ""
+
+#: schedule/includes/class-admin.php
+msgid "Manage places"
+msgstr ""
+
+#: schedule/includes/class-admin.php
+msgid "Manage services"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "March"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "May"
+msgstr ""
+
+#: schedule/includes/class-public-view.php schedule/includes/class-schedule-admin.php
+msgid "Mon"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Monastery"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Monday"
+msgstr ""
+
+#: schedule/assets/blocks.js schedule/includes/class-public-view.php
+msgid "Month"
+msgstr ""
+
+#: includes/class-profile.php
+msgid "Name"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "New date"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "New end time"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "New start time"
+msgstr ""
+
+#: includes/class-page-links.php
+msgid "News"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Next period"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Next service"
+msgstr ""
+
+#: schedule/includes/class-calendar-colors.php
+msgid "No highlighting"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "No parameters."
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "No services are listed for the selected period."
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "No services are listed for this date."
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "No upcoming service is listed yet."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Not configured"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "November"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "October"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "One-time"
+msgstr ""
+
+#: includes/class-profile.php
+msgid "Organisation type"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Original date"
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Pages included in the demo"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Parameters"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Parish"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Parish address, phone, email and website."
+msgstr ""
+
+#: assets/blocks.js includes/class-blocks.php
+msgid "Parish contacts"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Parish name and description."
+msgstr ""
+
+#: assets/blocks.js includes/class-admin.php includes/class-blocks.php
+msgid "Parish profile"
+msgstr ""
+
+#: georg-kloster-parish.php
+msgid "Parish profile, clergy, service places and service schedules for WordPress."
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Parish: this week's feasts"
+msgstr ""
+
+#: schedule/assets/blocks.js
+msgid "Period"
+msgstr ""
+
+#: includes/class-directory.php includes/class-profile.php
+msgid "Phone"
+msgstr ""
+
+#: includes/class-page-links.php
+msgid "Photo gallery"
+msgstr ""
+
+#: includes/class-place-media.php
+msgid "Photos"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Place"
+msgstr ""
+
+#: schedule/assets/blocks.js
+msgid "Place ID (0 for all)"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Place after rescheduling"
+msgstr ""
+
+#: includes/class-directory.php
+msgid "Place logo and photos"
+msgstr ""
+
+#: assets/blocks.js
+msgid "Places"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Previous period"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Print"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Publication date"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Published clergy profiles."
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Published service places with logos and photos."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Recommendation: %1$s — %2$s. You can change the color."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Recurrence"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Recurring"
+msgstr ""
+
+#: schedule/includes/class-calendar-colors.php
+msgid "Red"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Remove exception"
+msgstr ""
+
+#: includes/class-place-media.php
+msgid "Remove images"
+msgstr ""
+
+#: schedule/includes/class-public-view.php schedule/includes/class-schedule-admin.php
+msgid "Reschedule / change time"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Rescheduled from %s"
+msgstr ""
+
+#: schedule/includes/class-calendar-icons.php
+msgid "Resurrection of Christ — Descent into Hades"
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Russian"
+msgstr ""
+
+#: schedule/includes/class-public-view.php schedule/includes/class-schedule-admin.php
+msgid "Sat"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Saturday"
+msgstr ""
+
+#: schedule/includes/class-calendar-provider.php
+msgid "Save calendar service"
+msgstr ""
+
+#: includes/class-page-links.php
+msgid "Save sections"
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Schedule"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Schedule changes"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Schedule period"
+msgstr ""
+
+#: schedule/includes/class-admin.php
+msgid "Schedule settings"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Schedule view"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Select a place"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php schedule/includes/class-schedule.php
+msgid "Select a service place before saving."
+msgstr ""
+
+#: schedule/includes/class-calendar-colors.php
+msgid "Select a vestment color from the list."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Select an existing service place."
+msgstr ""
+
+#: schedule/includes/class-calendar-icons.php
+msgid "Select an image from the media library."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Select cancellation or rescheduling."
+msgstr ""
+
+#: includes/class-page-links.php
+msgid "Select content"
+msgstr ""
+
+#: includes/class-place-media.php
+msgid "Select image attachments only."
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Select the day and time for the weekly reminder."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Select the recurrence days."
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Selected week"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Send at"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Send on"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Sent to the WordPress administrator email. No email is sent until you select a time and enable reminders."
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "September"
+msgstr ""
+
+#: includes/class-page-links.php
+msgid "Sermons"
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Service"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Service change for"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Service date and time"
+msgstr ""
+
+#: schedule/includes/class-calendar-provider.php
+msgid "Service dates remain in WordPress. Feasts, liturgical marks and icons are loaded from the public calendar API and cached temporarily on this site."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Service description"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Service details"
+msgstr ""
+
+#: includes/class-directory.php schedule/includes/class-schedule-admin.php
+msgid "Service place"
+msgstr ""
+
+#: includes/class-blocks.php includes/class-directory.php
+msgid "Service places"
+msgstr ""
+
+#: includes/class-directory.php
+msgid "Service places (select all that apply)"
+msgstr ""
+
+#: includes/class-page-links.php schedule/includes/class-admin.php schedule/includes/class-public-view.php
+msgid "Service schedule"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Service schedule with week, month and list views."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Service scheduling"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Service type"
+msgstr ""
+
+#: schedule/includes/class-admin.php schedule/includes/class-public-view.php
+msgid "Services"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Services: %d"
+msgstr ""
+
+#: schedule/assets/blocks.js
+msgid "Settings"
+msgstr ""
+
+#: includes/class-profile.php
+msgid "Short name"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Shortcode"
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "Shortcodes and blocks"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Show"
+msgstr ""
+
+#: schedule/includes/class-calendar-icons.php
+msgid "Show a fallback image when the day icon is unavailable"
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Show demo preview"
+msgstr ""
+
+#: schedule/includes/class-schedule-calendar.php
+msgid "Show the calendar day icon"
+msgstr ""
+
+#: includes/class-page-links.php
+msgid "Site sections"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Skip this date"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Start time"
+msgstr ""
+
+#: schedule/includes/class-public-view.php schedule/includes/class-schedule-admin.php
+msgid "Sun"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Sunday"
+msgstr ""
+
+#: schedule/includes/class-calendar-icons.php
+msgid "Sunday: Resurrection of Christ"
+msgstr ""
+
+#: schedule/includes/class-calendar-icons.php
+msgid "The Savior — Christ Pantocrator"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "The automatic color follows the calendar for each date. A date-specific exception takes priority."
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "The calendar is temporarily unavailable."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "The calendar is temporarily unavailable. You can fill in the schedule manually."
+msgstr ""
+
+#: schedule/includes/class-calendar-adapter.php schedule/includes/class-calendar-provider.php
+msgid "The calendar returned invalid data."
+msgstr ""
+
+#: schedule/includes/class-calendar-provider.php
+msgid "The calendar service did not return a successful response."
+msgstr ""
+
+#: schedule/includes/class-calendar-provider.php
+msgid "The calendar service is temporarily unavailable."
+msgstr ""
+
+#: schedule/includes/class-schedule-calendar.php
+msgid "The day icon is unavailable."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "The end time does not exist because of a clock change."
+msgstr ""
+
+#: schedule/includes/class-schedule-calendar.php
+msgid "The icon is determined automatically for each service date. You choose the time and place."
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "The import creates published demo pages, posts, images and a separate menu. It does not send messages, enable payment services, install plugins or contact an external service."
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "The import did not finish. Saved demo items remain; repeat the import to resume without duplicating them."
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "The mail system did not confirm sending."
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "The next upcoming service."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "The original exception date is duplicated."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "The previous schedule has been retained."
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "The reminder was passed to the WordPress mail system."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "The service was not saved. Return to the form and correct the error."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "The title is already filled in. Clear it first to use the suggestion."
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "There are no great feasts in the coming week."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "There are no great feasts on this date."
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "There is no clear recommendation. Select a color manually."
+msgstr ""
+
+#: includes/class-place-media.php
+msgid "These images are displayed separately from the description, in the Places block and the schedule for this place."
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "This changes the front-page selection, not the content of your current homepage. Filled fields and assigned menus remain unchanged. You can restore the previous front page under Settings > Reading."
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "This local time does not exist because of a clock change."
+msgstr ""
+
+#: schedule/includes/class-public-view.php schedule/includes/class-schedule-admin.php
+msgid "Thu"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Thursday"
+msgstr ""
+
+#: includes/class-directory.php
+msgid "Time zone (leave empty to use WordPress time zone)"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Time zone (leave empty to use the place or parish time zone)"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Time zone and time details"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Today"
+msgstr ""
+
+#: schedule/includes/class-schedule.php
+msgid "Too many exceptions."
+msgstr ""
+
+#: schedule/includes/class-public-view.php schedule/includes/class-schedule-admin.php
+msgid "Tue"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Tuesday"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Type / recurrence"
+msgstr ""
+
+#: schedule/includes/class-calendar-provider.php
+msgid "Unknown calendar request."
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Upcoming service"
+msgstr ""
+
+#: schedule/includes/class-public-view.php
+msgid "Upcoming services"
+msgstr ""
+
+#: schedule/includes/class-calendar-colors.php
+msgid "Use recommended color"
+msgstr ""
+
+#: includes/class-place-media.php
+msgid "Use selected images"
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Use the demo homepage. Fill empty parish/theme fields and page links; assign the demo menu only if the primary menu is unassigned."
+msgstr ""
+
+#: schedule/includes/class-schedule-calendar.php
+msgid "Use the feast name"
+msgstr ""
+
+#: schedule/includes/class-calendar-colors.php
+msgid "Vestment color"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "Vestment color for this date"
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "View created homepage"
+msgstr ""
+
+#: schedule/includes/class-calendar-colors.php
+msgid "Violet"
+msgstr ""
+
+#: includes/class-directory.php includes/class-profile.php
+msgid "Website"
+msgstr ""
+
+#: schedule/includes/class-public-view.php schedule/includes/class-schedule-admin.php
+msgid "Wed"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Wednesday"
+msgstr ""
+
+#: schedule/assets/blocks.js schedule/includes/class-public-view.php
+msgid "Week"
+msgstr ""
+
+#: schedule/includes/class-calendar-icons.php
+msgid "Weekdays: selected fallback image (built-in: the Savior)"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Weekly feast reminder"
+msgstr ""
+
+#: schedule/includes/class-schedule-admin.php
+msgid "When and where the service takes place"
+msgstr ""
+
+#: schedule/includes/class-calendar-colors.php
+msgid "White"
+msgstr ""
+
+#: includes/class-demo-admin.php
+msgid "Without Schedule, the demo includes an ordinary editable schedule page. No plugin is required for the page content."
+msgstr ""
+
+#: includes/class-demo-admin.php includes/class-demo-importer.php
+msgid "You do not have permission to import this demo."
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "limit: number of services, 1–50; default 5."
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "location: service place ID; 0 (default) includes all published places."
+msgstr ""
+
+#: includes/class-blocks.php
+msgid "view: week (default), month or list."
+msgstr ""

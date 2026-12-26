@@ -12,10 +12,10 @@
 Нужны только mounts Core и tests:
 
 ```powershell
-npx.cmd --yes @wp-playground/cli@3.1.57 run-blueprint --mount-dir ./georg-kloster-prihod-core /wordpress/wp-content/plugins/georg-kloster-prihod-core --mount-dir ./tests /wordpress/wp-content/plugins/prihod-tests --blueprint tests/parish-merge-blueprint.json
+npx.cmd --yes @wp-playground/cli@3.1.57 run-blueprint --mount-dir ./georg-kloster-parish /wordpress/wp-content/plugins/georg-kloster-parish --mount-dir ./tests /wordpress/wp-content/plugins/prihod-tests --blueprint tests/parish-merge-blueprint.json
 ```
 
-Для проверки ZIP распаковать `georg-kloster-prihod-core-0.2.12.zip` и монтировать
+Для проверки ZIP распаковать `georg-kloster-parish-0.2.13.zip` и монтировать
 его каталог вместо исходника. Для минимальной платформы использовать копию
 Blueprint с WP6.5.13/PHP8.0. Результат: `tests/.parish-merge-result.json`.
 
@@ -29,9 +29,9 @@ Blueprint с WP6.5.13/PHP8.0. Результат: `tests/.parish-merge-result.js
 `parish-upgrade-blueprint.json` требует старые ZIP Core 0.1.5 и Schedule 0.1.10,
 распакованные отдельно в `build/parish-upgrade-old`. Монтировать их под прежними
 именами плагинов, новый Core — в `/next-parish`, tests — в `prihod-tests`.
-Сценарий копирует новый пакет поверх старого **только в одноразовом WordPress**,
-проверяет отключение Schedule и переход на следующий запрос без redeclare.
-Перед повтором распаковать старые ZIP заново: тест заменяет их в смонтированной копии.
+Сценарий устанавливает новый пакет в отдельную папку **только в одноразовом
+WordPress** и проверяет, что после переключения сохранились данные и отключился
+прежний Schedule.
 
 ## Импорт демо (проверен в «Приход» 0.2.0 / теме 0.4.35)
 
@@ -39,7 +39,7 @@ Blueprint с WP6.5.13/PHP8.0. Результат: `tests/.parish-merge-result.js
 монтированием темы, Core и `tests` в `prihod-tests` (Schedule встроен):
 
 ```powershell
-npx.cmd --yes @wp-playground/cli@3.1.57 run-blueprint --mount-dir ./georg-kloster-prihod /wordpress/wp-content/themes/georg-kloster-prihod --mount-dir ./georg-kloster-prihod-core /wordpress/wp-content/plugins/georg-kloster-prihod-core --mount-dir ./tests /wordpress/wp-content/plugins/prihod-tests --blueprint tests/demo-import-blueprint.json
+npx.cmd --yes @wp-playground/cli@3.1.57 run-blueprint --mount-dir ./georg-kloster-prihod /wordpress/wp-content/themes/georg-kloster-prihod --mount-dir ./georg-kloster-parish /wordpress/wp-content/plugins/georg-kloster-parish --mount-dir ./tests /wordpress/wp-content/plugins/prihod-tests --blueprint tests/demo-import-blueprint.json
 ```
 
 54 проверки прошли на WP7.1.3/PHP8.4.25 и WP6.5.13/PHP8.0.30: права, nonce,
@@ -119,7 +119,7 @@ WordPress/PHP, права редактора темы, отдельная фор
 экранов трёх самостоятельных плагинов с пустыми настройками.
 
 ```powershell
-npx.cmd --yes @wp-playground/cli@3.1.57 run-blueprint --mount-dir ./georg-kloster-prihod /wordpress/wp-content/themes/georg-kloster-prihod --mount-dir ./georg-kloster-prihod-core /wordpress/wp-content/plugins/georg-kloster-prihod-core --mount-dir ./tests /wordpress/wp-content/plugins/prihod-tests --blueprint tests/theme-plugins-blueprint.json
+npx.cmd --yes @wp-playground/cli@3.1.57 run-blueprint --mount-dir ./georg-kloster-prihod /wordpress/wp-content/themes/georg-kloster-prihod --mount-dir ./georg-kloster-parish /wordpress/wp-content/plugins/georg-kloster-parish --mount-dir ./tests /wordpress/wp-content/plugins/prihod-tests --blueprint tests/theme-plugins-blueprint.json
 ```
 
 Результат — `tests/.theme-plugins-result.json`. Для минимальной платформы
@@ -139,7 +139,7 @@ Connect Hub по 300 в RU и DE. Демо и многоязычные вход�
 ```powershell
 python scripts/compile-translations.py --only plugins
 python tests/plugin-i18n-check.py
-npx.cmd --yes @wp-playground/cli@3.1.57 run-blueprint --mount-dir ./georg-kloster-prihod-core /wordpress/wp-content/plugins/georg-kloster-prihod-core --mount-dir ./georg-kloster-connect-hub /wordpress/wp-content/plugins/georg-kloster-connect-hub --mount-dir ./tests /wordpress/wp-content/plugins/prihod-tests --blueprint tests/plugin-i18n-blueprint.json
+npx.cmd --yes @wp-playground/cli@3.1.57 run-blueprint --mount-dir ./georg-kloster-parish /wordpress/wp-content/plugins/georg-kloster-parish --mount-dir ./georg-kloster-connect-hub /wordpress/wp-content/plugins/georg-kloster-connect-hub --mount-dir ./tests /wordpress/wp-content/plugins/prihod-tests --blueprint tests/plugin-i18n-blueprint.json
 ```
 
 129 проверок прошли на WP7.1.3/PHP8.4.25 и WP6.5.13/PHP8.0.30. Проверены
@@ -158,7 +158,7 @@ RU-меню/настройки/блоки, английские экраны б�
 Он создаёт только искусственные материалы и не предназначен для живого сайта.
 
 ```powershell
-npx.cmd --yes @wp-playground/cli@3.1.57 run-blueprint --mount-dir ./georg-kloster-prihod /wordpress/wp-content/themes/georg-kloster-prihod --mount-dir ./georg-kloster-prihod-core /wordpress/wp-content/plugins/georg-kloster-prihod-core --mount-dir ./tests /wordpress/wp-content/plugins/prihod-tests --blueprint tests/home-settings-blueprint.json
+npx.cmd --yes @wp-playground/cli@3.1.57 run-blueprint --mount-dir ./georg-kloster-prihod /wordpress/wp-content/themes/georg-kloster-prihod --mount-dir ./georg-kloster-parish /wordpress/wp-content/plugins/georg-kloster-parish --mount-dir ./tests /wordpress/wp-content/plugins/prihod-tests --blueprint tests/home-settings-blueprint.json
 ```
 
 Отчёт — `tests/.home-settings-result.json`. Для минимальной платформы в копии
