@@ -27,7 +27,7 @@ final class Blocks {
         wp_register_style( 'gkpc-directory', plugins_url( 'assets/directory.css', GKPC_FILE ), array(), GKPC_VERSION );
         add_action( 'wp_enqueue_scripts', static function () { wp_enqueue_style( 'gkpc-directory' ); } );
         wp_register_script( 'gkpc-blocks', plugins_url( 'assets/blocks.js', GKPC_FILE ), array( 'wp-blocks', 'wp-element', 'wp-server-side-render', 'wp-i18n' ), GKPC_VERSION, true );
-        wp_set_script_translations( 'gkpc-blocks', 'georg-kloster-prihod-core', dirname( GKPC_FILE ) . '/languages' );
+        wp_set_script_translations( 'gkpc-blocks', 'georg-kloster-prihod-core' );
         foreach ( array( 'profile', 'contacts', 'clergy', 'places' ) as $name ) {
             register_block_type( 'gkpc/' . $name, array(
                 'api_version' => 3,

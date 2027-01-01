@@ -21,7 +21,7 @@ $rejected = static function ( int $id, array $input ) use ( $check ) {
     $check( $blocked, 'Invalid service was accepted by the WordPress save pipeline.' );
 };
 $rejected( $validation_post, $validation_input );
-$check( str_contains( $die_message, 'Выберите место служения перед сохранением.' ) && str_contains( $die_message, 'Богослужение не сохранено.' ), 'Missing-place error or unsaved warning is not explicit and Russian.' );
+$check( str_contains( $die_message, __( 'Select a service place before saving.', 'georg-kloster-prihod-core' ) ) && str_contains( $die_message, __( 'The service was not saved. Return to the form and correct the error.', 'georg-kloster-prihod-core' ) ), 'Missing-place error or unsaved warning is not explicit.' );
 $check( 400 === $die_args['response'] && true === $die_args['back_link'], 'Server fallback lacks error status or a way back to the form.' );
 $check( 'auto-draft' === get_post_status( $validation_post ) && 'Untitled service' === get_the_title( $validation_post ) && '' === get_post_field( 'post_content', $validation_post ), 'Invalid new service was partially published or changed.' );
 $check( '' === get_post_meta( $validation_post, '_gkpsch_service', true ), 'Invalid new service stored a partial rule.' );
@@ -36,7 +36,7 @@ $check( $original_rule === get_post_meta( $fixture['service'], '_gkpsch_service'
 $rejected( $validation_post, array_merge( $validation_input, array( 'location_id' => '' ) ) );
 $rejected( $validation_post, array_merge( $validation_input, array( 'location_id' => $bad_place ) ) );
 $rejected( $validation_post, array_merge( $validation_input, array( 'location_id' => $fixture['place'], 'time' => '26:00' ) ) );
-$check( str_contains( $die_message, 'Проверьте тип, даты и время службы.' ), 'Other validation errors bypass the pre-save guard.' );
+$check( str_contains( $die_message, __( 'Check the service type, dates and times.', 'georg-kloster-prihod-core' ) ), 'Other validation errors bypass the pre-save guard.' );
 remove_filter( 'wp_die_handler', $die_handler );
 $validation_input['location_id'] = $fixture['place'];
 $_POST = array( 'gkpsch_service_nonce' => wp_create_nonce( 'gkpsch_service_' . $validation_post ), 'gkpsch_service' => $validation_input );
@@ -51,6 +51,6 @@ $_POST = array();
 $check( $data === Schedule_Admin::before_save( $data, array( 'ID' => $validation_post ) ), 'Pre-save guard intercepted programmatic saves without editor fields.' );
 ob_start(); Schedule_Admin::render( get_post( $validation_post ) ); $validation_editor = ob_get_clean();
 $check( 1 === preg_match( '/<select name="gkpsch_service\[location_id\]" required aria-required="true"[^>]*><option value="">/', $validation_editor ), 'Main place selector is not marked required with an empty placeholder.' );
-$check( str_contains( $validation_editor, 'data-required-message="Выберите место служения перед сохранением."' ), 'Browser validation message is not localized.' );
+$check( str_contains( $validation_editor, 'data-required-message="' . esc_attr__( 'Select a service place before saving.', 'georg-kloster-prihod-core' ) . '"' ), 'Browser validation message does not use the plugin text domain.' );
 $check( false !== has_action( 'admin_notices', array( Schedule_Admin::class, 'notice' ) ), 'Fallback save errors are still never displayed.' );
 wp_delete_post( $validation_post, true );

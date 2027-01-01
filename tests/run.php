@@ -145,6 +145,7 @@ require dirname( __DIR__ ) . '/georg-kloster-prihod-core/schedule/includes/class
 require dirname( __DIR__ ) . '/georg-kloster-prihod-core/schedule/includes/class-calendar-colors.php';
 require dirname( __DIR__ ) . '/georg-kloster-prihod-core/schedule/includes/class-calendar-provider.php';
 require dirname( __DIR__ ) . '/georg-kloster-prihod-core/schedule/includes/class-calendar-adapter.php';
+$GLOBALS['options']['gkpsch_calendar_provider'] = array( 'enabled' => true );
 require dirname( __DIR__ ) . '/georg-kloster-prihod-core/schedule/includes/class-public-view.php';
 $location_filter = new ReflectionMethod( GeorgKlosterPrihodSchedule\Public_View::class, 'location_filter_visible' );
 check( ! $location_filter->invoke( null, 0, 0 ) && ! $location_filter->invoke( null, 1, 0 ), 'Schedule hides the place filter with zero or one published service place.' );

@@ -6,6 +6,7 @@ defined( 'ABSPATH' ) || exit;
 /** Place images are independent from editor content and theme thumbnail support. */
 final class Place_Media {
     public static function notice(): void {
+        if ( ! in_array( get_current_screen()->post_type ?? '', Directory::location_types(), true ) ) { return; }
         $key = 'gkpc_media_error_' . get_current_user_id();
         if ( $error = get_transient( $key ) ) { echo '<div class="notice notice-error"><p>' . esc_html( $error ) . '</p></div>'; delete_transient( $key ); }
     }

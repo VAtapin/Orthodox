@@ -44,6 +44,7 @@ final class Calendar_Adapter {
     }
     public static function day( string $date ) {
         if ( ! Occurrences::date( $date ) ) { return new \WP_Error( 'date', __( 'Invalid date.', 'georg-kloster-prihod-core' ), array( 'status' => 400 ) ); }
+        if ( ! Calendar_Provider::enabled() ) { return array( 'date' => $date, 'feasts' => array(), 'icon' => Calendar_Icons::fallback( $date ), 'recommendation' => null ); }
         $data = self::request( 'day', array( 'date' => $date ) );
         if ( is_wp_error( $data ) ) { return $data; }
         if ( ! is_array( $data['day'] ?? null ) || ( $data['day']['date'] ?? '' ) !== $date || ! is_array( $data['day']['events'] ?? null ) ) { return new \WP_Error( 'calendar_schema', __( 'The calendar returned invalid data.', 'georg-kloster-prihod-core' ), array( 'status' => 502 ) ); }
@@ -62,6 +63,7 @@ final class Calendar_Adapter {
     /** One cached provider month; no per-day API calls or saved service colors. */
     public static function month( string $date ) {
         if ( ! Occurrences::date( $date ) || '01' !== substr( $date, -2 ) ) { return new \WP_Error( 'date', __( 'Invalid date.', 'georg-kloster-prihod-core' ), array( 'status' => 400 ) ); }
+        if ( ! Calendar_Provider::enabled() ) { return array( 'date' => $date, 'days' => array() ); }
         $data = self::request( 'month', array( 'year' => (int) substr( $date, 0, 4 ), 'month' => (int) substr( $date, 5, 2 ) ) );
         if ( is_wp_error( $data ) ) { return $data; }
         if ( ! is_array( $data['days'] ?? null ) ) { return new \WP_Error( 'calendar_schema', __( 'The calendar returned invalid data.', 'georg-kloster-prihod-core' ), array( 'status' => 502 ) ); }

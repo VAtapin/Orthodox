@@ -281,6 +281,14 @@ msgstr ""
 msgid "Email"
 msgstr ""
 
+#: schedule/includes/class-calendar-provider.php
+msgid "Enable the Bible Desktop calendar"
+msgstr ""
+
+#: schedule/includes/class-calendar-reminders.php
+msgid "Enable the Bible Desktop calendar to send feast reminders."
+msgstr ""
+
 #: schedule/includes/class-calendar-reminders.php
 msgid "Enable the weekly reminder"
 msgstr ""
@@ -389,7 +397,7 @@ msgstr ""
 msgid "Invalid date or nonexistent local rescheduling time."
 msgstr ""
 
-#: schedule/includes/class-calendar-adapter.php
+#: schedule/includes/class-calendar-adapter.php schedule/includes/class-calendar-provider.php
 msgid "Invalid date."
 msgstr ""
 
@@ -801,10 +809,6 @@ msgstr ""
 msgid "Service date and time"
 msgstr ""
 
-#: schedule/includes/class-calendar-provider.php
-msgid "Service dates remain in WordPress. Feasts, liturgical marks and icons are loaded from the public calendar API and cached temporarily on this site."
-msgstr ""
-
 #: schedule/includes/class-schedule-admin.php
 msgid "Service description"
 msgstr ""
@@ -903,6 +907,10 @@ msgstr ""
 
 #: schedule/includes/class-calendar-icons.php
 msgid "Sunday: Resurrection of Christ"
+msgstr ""
+
+#: schedule/includes/class-calendar-provider.php
+msgid "The Bible Desktop calendar is disabled."
 msgstr ""
 
 #: schedule/includes/class-calendar-icons.php
@@ -1117,12 +1125,20 @@ msgstr ""
 msgid "When and where the service takes place"
 msgstr ""
 
+#: schedule/includes/class-calendar-provider.php
+msgid "When enabled, this site contacts bible-desktop.com with calendar dates, a language and the selected profile, and loads calendar images and liturgical marks. Visitor contact details are not sent."
+msgstr ""
+
 #: schedule/includes/class-calendar-colors.php
 msgid "White"
 msgstr ""
 
 #: includes/class-demo-admin.php
 msgid "Without Schedule, the demo includes an ordinary editable schedule page. No plugin is required for the page content."
+msgstr ""
+
+#: schedule/includes/class-calendar-provider.php
+msgid "You can create and publish worship schedules without Bible Desktop. Connect it to add feast names, commemorations, liturgical marks, automatic vestment colors, day icons and weekly feast reminders."
 msgstr ""
 
 #: includes/class-demo-admin.php includes/class-demo-importer.php

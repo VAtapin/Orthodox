@@ -15,7 +15,7 @@ def archive(folder: Path, filename: str, excluded: tuple[tuple[str, str], ...] =
     with zipfile.ZipFile(BUILD / filename, "w", zipfile.ZIP_DEFLATED) as output:
         for path in sorted(folder.rglob("*")):
             if path.is_file():
-                if path.relative_to(folder).parts[:2] in excluded:
+                if any(path.relative_to(folder).parts[:len(prefix)] == prefix for prefix in excluded):
                     continue
                 output.write(path, Path(folder.name) / path.relative_to(folder))
 
@@ -46,7 +46,7 @@ for name in (("prihod-telegram", "prihod-whatsapp", "prihod-social") if "connect
 if "core" in selected:
     archive(ROOT / "prihod", "prihod-1.0.0-rc.20.zip")
 if "parish-core" in selected or "parish-schedule" in selected:
-    archive(ROOT / "georg-kloster-prihod-core", "georg-kloster-prihod-core-0.2.13.zip")
+    archive(ROOT / "georg-kloster-prihod-core", "georg-kloster-prihod-core-0.2.13.zip", (("languages",),))
 if "parish-social" in selected or "connect-hub" in selected:
     archive(ROOT / "georg-kloster-connect-hub", "georg-kloster-connect-hub-0.4.10.zip")
 if "theme" in selected:

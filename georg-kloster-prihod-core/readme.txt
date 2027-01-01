@@ -1,5 +1,5 @@
 === Georg-Kloster Prihod Core ===
-Contributors: vatapin
+Contributors: atapin
 Tags: parish, church, clergy, contacts
 Requires at least: 6.5
 Requires PHP: 8.0
@@ -46,7 +46,11 @@ Replace 123 with the place ID from its edit URL (post=123), or omit location to 
 
 == External services ==
 
-Calendar hints, liturgical marks and day icons use the fixed public HTTPS origin https://bible-desktop.com. Dates, language and the selected calendar profile are sent to its calendar API. Calendar icons are downloaded and cached locally; visitor contact data is not transmitted. The API address is not an editable setting and saved custom origins are ignored. The provider's terms/privacy policy apply. Saved services remain editable if the calendar service is unavailable. This plugin does not create services from calendar responses or send form submissions.
+The optional Bible Desktop integration (https://bible-desktop.com/) is disabled by default. To enable it, go to Parish → Schedule settings → Calendar service. Without it, you can still create and publish service schedules and select vestment colors manually. The integration adds feast names, commemorations, liturgical marks, automatic vestment colors, day icons and optional weekly feast reminders.
+
+When enabled, calendar dates (or month and year), language and the selected calendar profile are sent to the Bible Desktop calendar API. Icons are downloaded and cached locally. Liturgical marks can load from Bible Desktop in the visitor’s browser. Visitor names, email addresses and form submissions are not sent. The connection can be turned off in the same settings. The plugin does not create services from calendar responses.
+
+Bible Desktop [API terms](https://bible-desktop.com/pages/api-terms) and [API privacy policy](https://bible-desktop.com/pages/api-privacy).
 
 == Privacy ==
 

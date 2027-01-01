@@ -601,9 +601,6 @@ msgstr "Gottesdienständerung für"
 msgid "Service date and time"
 msgstr "Datum und Uhrzeit des Gottesdienstes"
 
-msgid "Service dates remain in WordPress. Feasts, liturgical marks and icons are loaded from the public calendar API and cached temporarily on this site."
-msgstr "Die Gottesdiensttermine bleiben in WordPress. Feste, liturgische Zeichen und Ikonen werden über die öffentliche Kalender-API geladen und vorübergehend auf dieser Website gespeichert."
-
 msgid "Service description"
 msgstr "Beschreibung des Gottesdienstes"
 
@@ -855,3 +852,18 @@ msgstr "location: ID des Gottesdienstorts. 0 (Standard) schließt alle veröffen
 
 msgid "view: week (default), month or list."
 msgstr "view: week (Standard), month oder list."
+
+msgid "You can create and publish worship schedules without Bible Desktop. Connect it to add feast names, commemorations, liturgical marks, automatic vestment colors, day icons and weekly feast reminders."
+msgstr "Du kannst Gottesdienstpläne ohne Bible Desktop erstellen und veröffentlichen. Verbinde den Kalender, um Festnamen, Gedenktage, liturgische Zeichen, automatische Gewandfarben, Tagesikonen und wöchentliche Erinnerungen an Feste hinzuzufügen."
+
+msgid "Enable the Bible Desktop calendar"
+msgstr "Bible-Desktop-Kalender aktivieren"
+
+msgid "When enabled, this site contacts bible-desktop.com with calendar dates, a language and the selected profile, and loads calendar images and liturgical marks. Visitor contact details are not sent."
+msgstr "Nach der Aktivierung sendet diese Website Kalenderdaten, Sprache und Kalenderprofil an bible-desktop.com und lädt Kalenderbilder und liturgische Zeichen. Kontaktdaten von Besuchern werden nicht übermittelt."
+
+msgid "The Bible Desktop calendar is disabled."
+msgstr "Der Bible-Desktop-Kalender ist deaktiviert."
+
+msgid "Enable the Bible Desktop calendar to send feast reminders."
+msgstr "Aktiviere den Bible-Desktop-Kalender, um Erinnerungen an Feste zu verschicken."

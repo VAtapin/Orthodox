@@ -9,7 +9,7 @@ final class Public_View {
     public static function register(): void {
         wp_register_script( 'gkpsch-blocks', plugins_url( 'assets/blocks.js', GKPSCH_FILE ), array( 'wp-blocks', 'wp-element', 'wp-block-editor', 'wp-components', 'wp-server-side-render', 'wp-i18n' ), GKPSCH_VERSION, true );
         wp_register_style( 'gkpsch-public', plugins_url( 'assets/public.css', GKPSCH_FILE ), array(), GKPSCH_VERSION . '.' . filemtime( dirname( GKPSCH_FILE ) . '/assets/public.css' ) );
-        wp_set_script_translations( 'gkpsch-blocks', 'georg-kloster-prihod-core', dirname( GKPC_FILE ) . '/languages' );
+        wp_set_script_translations( 'gkpsch-blocks', 'georg-kloster-prihod-core' );
         add_action( 'wp_enqueue_scripts', function () { wp_enqueue_style( 'gkpsch-public' ); } );
         $blocks = self::blocks();
         wp_localize_script( 'gkpsch-blocks', 'gkpschBlocks', $blocks );

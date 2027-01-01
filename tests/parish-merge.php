@@ -23,7 +23,7 @@ $check(
     && 'georg-kloster-prihod-core/georg-kloster-prihod-core.php' === plugin_basename( GKPC_FILE ),
     'The plugin name, text domain and package path must use the original Parish Core slug.'
 );
-$check( 'Богослужения' === translate( 'Services', 'georg-kloster-prihod-core' ), 'Bundled schedule translation did not load from the Parish domain.' );
+$check( ! is_dir( dirname( GKPC_FILE ) . '/languages' ), 'The WordPress.org ZIP must use directory language packs.' );
 $check( ! is_plugin_active( 'georg-kloster-prihod-schedule/georg-kloster-prihod-schedule.php' ), 'Old Schedule remains active.' );
 $check( str_contains( GKPSCH_FILE, '/georg-kloster-prihod-core/schedule/' ), 'Schedule still runs from the old package.' );
 $check( array() === GeorgKlosterPrihodCore\Demo_Importer::state(), 'Merge implicitly imported demo data.' );
@@ -86,8 +86,7 @@ $check( 'https://bible-desktop.com' === $safe['origin'], 'Hidden origin can stil
 do_action( 'admin_init' );
 ob_start(); GeorgKlosterPrihodSchedule\Admin::settings_page(); $settings = ob_get_clean();
 $check( ! str_contains( $settings, '[origin]' ) && ! str_contains( $settings, 'obsolete-calendar.example' ), 'API address field remains in settings.' );
-Calendar_Provider::request( 'day', array( 'date' => '2026-10-19' ) );
-$check( count( $http ) > 0 && str_starts_with( end( $http ), 'https://bible-desktop.com/api/v1/calendar/day' ), 'Calendar request ignored fixed origin.' );
+require __DIR__ . '/parish-calendar-consent.php';
 
 require_once ABSPATH . 'wp-admin/includes/file.php'; require_once ABSPATH . 'wp-admin/includes/media.php'; require_once ABSPATH . 'wp-admin/includes/image.php';
 $images = array();

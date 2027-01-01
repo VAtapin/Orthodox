@@ -9,7 +9,6 @@
  * Requires PHP: 8.0
  * License: GPL-2.0-or-later
  * Text Domain: georg-kloster-prihod-core
- * Domain Path: /languages
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -31,14 +30,12 @@ require_once __DIR__ . '/includes/class-place-media.php';
 register_activation_hook( __FILE__, array( 'GeorgKlosterPrihodCore\\Schedule_Module', 'activate' ) );
 register_deactivation_hook( __FILE__, static function () { wp_clear_scheduled_hook( 'gkpsch_calendar_reminder' ); } );
 add_action( 'plugins_loaded', array( 'GeorgKlosterPrihodCore\\Schedule_Module', 'load' ), 0 );
+add_action( 'wp_initialize_site', array( 'GeorgKlosterPrihodCore\\Schedule_Module', 'initialize_site' ), 20 );
+add_action( 'init', array( 'GeorgKlosterPrihodCore\\Schedule_Module', 'upgrade_network_site' ) );
 add_action( 'admin_enqueue_scripts', array( 'GeorgKlosterPrihodCore\\Place_Media', 'assets' ) );
 add_action( 'admin_notices', array( 'GeorgKlosterPrihodCore\\Place_Media', 'notice' ) );
 add_action( 'pre_get_posts', array( 'GeorgKlosterPrihodCore\\Directory', 'unified_list' ) );
 add_filter( 'wp_count_posts', array( 'GeorgKlosterPrihodCore\\Directory', 'counts' ), 10, 3 );
-add_action( 'init', static function () {
-    // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- Register bundled catalogs for installs without a WordPress.org language pack.
-    load_plugin_textdomain( 'georg-kloster-prihod-core', false, dirname( plugin_basename( GKPC_FILE ) ) . '/languages' );
-}, 0 );
 add_action( 'init', array( 'GeorgKlosterPrihodCore\\Directory', 'register' ) );
 add_action( 'init', array( 'GeorgKlosterPrihodCore\\Directory', 'register_legacy' ), 11 );
 add_action( 'init', array( 'GeorgKlosterPrihodCore\\Blocks', 'register' ) );

@@ -17,7 +17,7 @@ Calendar suggestions, liturgical marks and day icons are fetched from the fixed 
 
 == External services ==
 
-Calendar hints contact https://bible-desktop.com. Dates, language and provider profile are passed through the calendar API; icon files are downloaded into local uploads. The origin is fixed in code. The module does not transmit visitor contact data. The provider's terms and privacy policy apply to calendar requests.
+With administrator opt-in, calendar hints contact https://bible-desktop.com. Dates, language and provider profile are passed through the calendar API; icon files are downloaded into local uploads. The origin is fixed in code. The module does not transmit visitor contact data.
 
 == Installation ==
 

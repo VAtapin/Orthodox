@@ -25,7 +25,7 @@ final class Calendar_Reminders {
     }
     public static function next( \DateTimeImmutable $now ): ?\DateTimeImmutable {
         $options = self::options();
-        if ( ! $options['enabled'] || ! Occurrences::time( $options['time'] ) || ! Modules::enabled( 'schedule' ) ) { return null; }
+        if ( ! Calendar_Provider::enabled() || ! $options['enabled'] || ! Occurrences::time( $options['time'] ) || ! Modules::enabled( 'schedule' ) ) { return null; }
         $now = $now->setTimezone( new \DateTimeZone( Profile::get()['timezone'] ) );
         $day = $now->setTime( 0, 0 )->modify( '+' . ( ( (int) $options['weekday'] - (int) $now->format( 'w' ) + 7 ) % 7 ) . ' days' );
         for ( $attempt = 0; $attempt < 3; ++$attempt, $day = $day->modify( '+7 days' ) ) {
@@ -42,7 +42,7 @@ final class Calendar_Reminders {
     }
     public static function run( string $date, int $attempt = 0, ?\DateTimeImmutable $now = null ): void {
         self::schedule_next(); $options = self::options();
-        if ( ! $options['enabled'] || ! Occurrences::time( $options['time'] ) || ! Modules::enabled( 'schedule' ) || ! Occurrences::date( $date ) || ! in_array( $attempt, array( 0, 1, 2 ), true ) ) { return; }
+        if ( ! Calendar_Provider::enabled() || ! $options['enabled'] || ! Occurrences::time( $options['time'] ) || ! Modules::enabled( 'schedule' ) || ! Occurrences::date( $date ) || ! in_array( $attempt, array( 0, 1, 2 ), true ) ) { return; }
         $zone = new \DateTimeZone( Profile::get()['timezone'] ); $from = new \DateTimeImmutable( $date, $zone ); $now = $now ? $now->setTimezone( $zone ) : new \DateTimeImmutable( 'now', $zone );
         if ( $from > $now || $from->modify( '+7 days' ) <= $now || get_option( 'gkpsch_calendar_last_sent', '' ) === $date || get_option( 'gkpsch_calendar_last_attempt', '' ) === $date ) { return; }
         $lock = Lock::acquire( 'gkpsch_calendar_mail_lock', 300 ); if ( ! $lock ) { return; }
@@ -71,6 +71,7 @@ final class Calendar_Reminders {
     public static function render(): void {
         $options = self::options();
         echo '<section class="gkpsch-dash-card"><h2>' . esc_html__( 'Weekly feast reminder', 'georg-kloster-prihod-core' ) . '</h2><p>' . esc_html__( 'Sent to the WordPress administrator email. No email is sent until you select a time and enable reminders.', 'georg-kloster-prihod-core' ) . '</p>';
+        if ( ! Calendar_Provider::enabled() ) { echo '<p>' . esc_html__( 'Enable the Bible Desktop calendar to send feast reminders.', 'georg-kloster-prihod-core' ) . '</p></section>'; return; }
         settings_errors( self::OPTION );
         echo '<form action="' . esc_url( admin_url( 'options.php' ) ) . '" method="post">'; settings_fields( 'gkpsch_calendar' );
         echo '<p><label><input type="checkbox" name="' . esc_attr( self::OPTION ) . '[enabled]" value="1"' . checked( $options['enabled'], true, false ) . '> ' . esc_html__( 'Enable the weekly reminder', 'georg-kloster-prihod-core' ) . '</label></p><p><label>' . esc_html__( 'Send on', 'georg-kloster-prihod-core' ) . ' <select name="' . esc_attr( self::OPTION ) . '[weekday]">';

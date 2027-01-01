@@ -131,7 +131,7 @@ final class Schedule_Admin {
     private static function can_save( int $id ): bool {
         if ( ! Modules::enabled( 'schedule' ) || ! current_user_can( 'manage_gkpsch_schedule' ) || ! current_user_can( 'edit_post', $id ) || wp_is_post_autosave( $id ) || wp_is_post_revision( $id ) || ( defined( 'DOING_AUTOSAVE' ) && DOING_AUTOSAVE ) ) { return false; }
         $nonce = is_string( $_POST['gkpsch_service_nonce'] ?? null ) ? sanitize_text_field( wp_unslash( $_POST['gkpsch_service_nonce'] ) ) : '';
-        return is_string( $nonce ) && wp_verify_nonce( sanitize_text_field( wp_unslash( $nonce ) ), 'gkpsch_service_' . $id ) && is_array( $_POST['gkpsch_service'] ?? null );
+        return wp_verify_nonce( $nonce, 'gkpsch_service_' . $id ) && is_array( $_POST['gkpsch_service'] ?? null );
     }
     /** Reject the classic editor submission before WordPress writes its title/status. */
     public static function before_save( array $data, array $postarr ): array {
@@ -171,6 +171,7 @@ final class Schedule_Admin {
         }
     }
     public static function notice(): void {
+        if ( 'gkpsch_service' !== ( get_current_screen()->post_type ?? '' ) ) { return; }
         $key = 'gkpsch_schedule_error_' . get_current_user_id();
         if ( current_user_can( 'manage_gkpsch_schedule' ) && ( $message = get_transient( $key ) ) ) {
             delete_transient( $key );

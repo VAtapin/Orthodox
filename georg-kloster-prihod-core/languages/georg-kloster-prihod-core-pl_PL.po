@@ -601,9 +601,6 @@ msgstr "Zmiana nabożeństwa w dniu"
 msgid "Service date and time"
 msgstr "Data i godzina nabożeństwa"
 
-msgid "Service dates remain in WordPress. Feasts, liturgical marks and icons are loaded from the public calendar API and cached temporarily on this site."
-msgstr "Terminy nabożeństw pozostają w WordPressie. Święta, oznaczenia liturgiczne i ikony są pobierane z publicznego API kalendarza i przechowywane tymczasowo w witrynie."
-
 msgid "Service description"
 msgstr "Opis nabożeństwa"
 
@@ -855,3 +852,18 @@ msgstr "location: identyfikator miejsca nabożeństw. Wartość 0 (domyślna) uw
 
 msgid "view: week (default), month or list."
 msgstr "view: week (domyślnie), month lub list."
+
+msgid "You can create and publish worship schedules without Bible Desktop. Connect it to add feast names, commemorations, liturgical marks, automatic vestment colors, day icons and weekly feast reminders."
+msgstr "Możesz tworzyć i publikować rozkład nabożeństw bez Bible Desktop. Połącz kalendarz, aby dodać nazwy świąt, wspomnienia, znaki liturgiczne, automatyczny dobór koloru szat, ikony dnia i cotygodniowe przypomnienia o świętach."
+
+msgid "Enable the Bible Desktop calendar"
+msgstr "Włącz kalendarz Bible Desktop"
+
+msgid "When enabled, this site contacts bible-desktop.com with calendar dates, a language and the selected profile, and loads calendar images and liturgical marks. Visitor contact details are not sent."
+msgstr "Po włączeniu witryna wysyła do bible-desktop.com daty kalendarzowe, język i wybrany profil oraz pobiera obrazy i znaki liturgiczne. Dane kontaktowe odwiedzających nie są wysyłane."
+
+msgid "The Bible Desktop calendar is disabled."
+msgstr "Kalendarz Bible Desktop jest wyłączony."
+
+msgid "Enable the Bible Desktop calendar to send feast reminders."
+msgstr "Włącz kalendarz Bible Desktop, aby wysyłać przypomnienia o świętach."

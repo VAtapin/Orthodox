@@ -195,7 +195,6 @@ final class Demo_Importer {
             $state['locale'] = $locale; self::save( $state );
             if ( empty( $state['complete'] ) ) {
                 $state['include_schedule'] = $with_schedule;
-                require_once ABSPATH . 'wp-admin/includes/media.php'; require_once ABSPATH . 'wp-admin/includes/file.php'; require_once ABSPATH . 'wp-admin/includes/image.php';
                 foreach ( $pack['media'] as $key => $row ) { $state['media'][$key] = self::media( $pack, $key, $row ); self::save( $state ); }
                 foreach ( $pack['categories'] as $key => $name ) { $state['categories'][$key] = self::category( $pack, $key, $name ); self::save( $state ); }
                 foreach ( $pack['pages'] as $key => $row ) { $state['pages'][$key] = self::post( $pack, 'page-' . $key, $row, 'page' ); self::save( $state ); }
