@@ -867,3 +867,9 @@ msgstr "Kalendarz Bible Desktop jest wyłączony."
 
 msgid "Enable the Bible Desktop calendar to send feast reminders."
 msgstr "Włącz kalendarz Bible Desktop, aby wysyłać przypomnienia o świętach."
+
+msgid "Bible Desktop calendar is not connected"
+msgstr "Kalendarz Bible Desktop nie jest połączony"
+
+msgid "Go to Bible Desktop settings"
+msgstr "Przejdź do ustawień Bible Desktop"

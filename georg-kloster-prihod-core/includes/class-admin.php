@@ -25,6 +25,9 @@ final class Admin {
         if ( ! current_user_can( 'manage_gkpc_profile' ) ) { wp_die( esc_html__( 'Access denied.', 'georg-kloster-prihod-core' ) ); }
         $profile = Profile::raw();
         echo '<div class="wrap"><h1>' . esc_html__( 'Parish profile', 'georg-kloster-prihod-core' ) . '</h1>';
+        if ( class_exists( '\GeorgKlosterPrihodSchedule\Calendar_Provider' ) ) {
+            \GeorgKlosterPrihodSchedule\Calendar_Provider::setup_notice();
+        }
         settings_errors( Profile::OPTION );
         Demo_Admin::link();
         echo '<form method="post" action="' . esc_url( admin_url( 'options.php' ) ) . '">';

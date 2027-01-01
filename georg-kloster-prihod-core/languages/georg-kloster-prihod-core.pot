@@ -89,6 +89,10 @@ msgstr ""
 msgid "Before your visit"
 msgstr ""
 
+#: schedule/includes/class-calendar-provider.php
+msgid "Bible Desktop calendar is not connected"
+msgstr ""
+
 #: schedule/includes/class-calendar-colors.php
 msgid "Black"
 msgstr ""
@@ -363,6 +367,10 @@ msgstr ""
 
 #: georg-kloster-prihod-core.php
 msgid "Georg-Kloster Prihod Core"
+msgstr ""
+
+#: schedule/includes/class-calendar-provider.php
+msgid "Go to Bible Desktop settings"
 msgstr ""
 
 #: schedule/includes/class-calendar-colors.php

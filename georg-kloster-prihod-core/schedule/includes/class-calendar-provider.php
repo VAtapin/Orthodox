@@ -15,6 +15,13 @@ final class Calendar_Provider {
 
     public static function enabled(): bool { return self::options()['enabled']; }
 
+    public static function setup_notice(): void {
+        if ( self::enabled() || ! current_user_can( 'manage_gkpsch_settings' ) ) { return; }
+        echo '<div class="notice notice-info" id="gkpsch-calendar-setup"><p><strong>' . esc_html__( 'Bible Desktop calendar is not connected', 'georg-kloster-prihod-core' ) . '</strong></p>';
+        echo '<p>' . esc_html__( 'You can create and publish worship schedules without Bible Desktop. Connect it to add feast names, commemorations, liturgical marks, automatic vestment colors, day icons and weekly feast reminders.', 'georg-kloster-prihod-core' ) . '</p>';
+        echo '<p><a class="button button-primary" href="' . esc_url( admin_url( 'admin.php?page=gkpsch-settings#gkpsch-calendar-service' ) ) . '">' . esc_html__( 'Go to Bible Desktop settings', 'georg-kloster-prihod-core' ) . '</a></p></div>';
+    }
+
     public static function sanitize( $input ): array {
         $previous = self::options();
         if ( ! is_array( $input ) ) { return $previous; }
@@ -28,7 +35,7 @@ final class Calendar_Provider {
 
     public static function render(): void {
         $options = self::options();
-        echo '<h2>' . esc_html__( 'Calendar service', 'georg-kloster-prihod-core' ) . '</h2>';
+        echo '<h2 id="gkpsch-calendar-service">' . esc_html__( 'Calendar service', 'georg-kloster-prihod-core' ) . '</h2>';
         echo '<p>' . esc_html__( 'You can create and publish worship schedules without Bible Desktop. Connect it to add feast names, commemorations, liturgical marks, automatic vestment colors, day icons and weekly feast reminders.', 'georg-kloster-prihod-core' ) . '</p>';
         settings_errors( self::OPTION );
         echo '<form action="' . esc_url( admin_url( 'options.php' ) ) . '" method="post">';

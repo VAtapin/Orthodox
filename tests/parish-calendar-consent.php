@@ -3,11 +3,15 @@ use GeorgKlosterPrihodSchedule\Calendar_Adapter;
 use GeorgKlosterPrihodSchedule\Calendar_Provider;
 
 $http_before = count( $http );
+ob_start(); \GeorgKlosterPrihodCore\Admin::page(); $parish_page = ob_get_clean();
+$check( str_contains( $parish_page, 'id="gkpsch-calendar-setup"' ) && str_contains( $parish_page, 'page=gkpsch-settings#gkpsch-calendar-service' ), 'Parish page does not point to calendar setup.' );
 $day = Calendar_Adapter::day( '2026-10-19' );
 $check( ! Calendar_Provider::enabled() && array() === $day['feasts'] && array() === Calendar_Adapter::month( '2026-10-01' )['days'], 'Legacy options must not imply consent.' );
 $check( '' === Calendar_Provider::mark_url( '/assets/typikon/great.svg' ) && '' === Calendar_Provider::icon_url( 'https://bible-desktop.com/storage/calendar-icons/' . str_repeat( 'a', 64 ) . '.png' ), 'Disabled integration exposed a remote image.' );
 $check( $http_before === count( $http ), 'Disabled calendar contacted Bible Desktop.' );
 update_option( Calendar_Provider::OPTION, Calendar_Provider::sanitize( array( 'profile' => 'parish', 'enabled' => '1' ) ) );
+ob_start(); \GeorgKlosterPrihodCore\Admin::page(); $parish_page = ob_get_clean();
+$check( ! str_contains( $parish_page, 'id="gkpsch-calendar-setup"' ), 'Connected installations still show the setup notice.' );
 $fixture_reply = static function ( $pre, $args, $url ) {
     if ( ! str_contains( $url, '/api/v1/calendar/day' ) ) { return $pre; }
     return array(
